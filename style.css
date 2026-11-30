@@ -24,5 +24,10 @@ td.v{white-space:nowrap;font-weight:600}
 .legend span{margin-right:14px}
 img{max-width:100%;border-radius:6px;border:1px solid var(--edge)}
 ul.src li{margin:.35em 0}
+nav.top{margin-left:auto;display:flex;gap:16px}header.site nav.top a{font-weight:600;letter-spacing:.02em;color:var(--muted)}
+article p,article li{font-size:1.05rem}
+article h2{text-transform:none;letter-spacing:0;font-size:1.3rem}
+figure{margin:22px 0}figcaption{margin-top:6px}
+.dek{font-size:1.15rem;color:var(--muted)}
 footer{margin-top:50px;border-top:1px solid var(--edge);padding-top:14px;color:var(--muted);font-size:.88rem}
 @media (max-width:640px){td.v{white-space:normal}th:nth-child(4),td:nth-child(4){display:none}}
