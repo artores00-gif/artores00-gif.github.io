@@ -1,0 +1,8 @@
+company,mandatory_gbp,voluntary_gbp,alternative_action_gbp,total_gbp,already_paid_to_customers_gbp,note,source
+ENWL,2058201,2089645,290000,4437846,4147846,"alternative action 0.29m to consumers; also agreed 3.7m shareholder-funded network resilience","Ofgem final report 9 Jun 2022 PDF pp.8-9 (S1); press release notes-to-editors table (S5)"
+NPg,9790000,2600000,7690000,20080000,12390000,"alternative action 7.69m includes redress for customer-communication issues (call centre)","S1 pp.8-9; S5"
+WPD (now NGED),203735,0,0,203735,203735,"","S5 table"
+UKPN,8225,0,0,8225,8225,"","S5 table"
+SPEN (SP Energy Networks),2910000,1327200,0,4237200,4237200,"further redress not required: had paid extra 150 pounds to customers off over 48 hours","S1 p.9; S5"
+SSEN,8300000,4800000,2300000,15400000,13100000,"alternative action 2.30m; also agreed 1.2m shareholder-funded network resilience","S1 pp.8-9; S5"
+Total,23270161,10816845,10280000,44367006,34087006,"three DNOs (NPg SSEN ENWL) paid 29.64m and agreed extra 10.28m per S1; press release rounds to 44m and 10.3m","S5"

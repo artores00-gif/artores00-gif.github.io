@@ -1,0 +1,7 @@
+company,voltage_band,overhead_km_2026_dataset
+NPg,LV,4002.0
+NPg,HV (6.6-20 kV),18157.0
+NPg,EHV (33-132 kV),4871.0
+ENWL,LV,2057.0
+ENWL,HV (6.6-20 kV),7472.0
+ENWL,EHV (33-132 kV),2790.0

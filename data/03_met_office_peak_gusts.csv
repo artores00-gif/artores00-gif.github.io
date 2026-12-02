@@ -1,0 +1,13 @@
+station,gust_kt,gust_mph,lat_approx_OUR_PLACEMENT,lon_approx_OUR_PLACEMENT,note,source_id,page,label
+Brizlee Wood (Northumberland),85,98,55.4,-1.8,highest gust; hill 5 km west of Alnwick,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+"Cairnwell (Aberdeenshire), 928 m",102,117,56.88,-3.42,mountain site; not a lowland gust,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Berry Head (Devon),80,92,50.4,-3.49,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Orlock Head (County Down),76,87,54.65,-5.58,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Saxa Vord (Shetland),70,81,60.83,-0.85,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Aberporth (Dyfed),70,81,52.14,-4.57,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Needles Old Battery (Isle of Wight),70,81,50.66,-1.59,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Inverbervie (Kincardineshire),68,78,56.85,-2.28,in red-warning area,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Boulmer (Northumberland),68,78,55.42,-1.6,in red-warning area,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Loftus (North Yorkshire),67,77,54.55,-0.88,in red-warning area,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Redesdale Camp (Northumberland),66,76,55.28,-2.27,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)
+Charterhall (Borders),64,74,55.7,-2.4,,F-MO,"Met Office storm summary PDF pp.1-3 (text). Coordinates are ours, from place names: check against MIDAS station metadata.",measured (Met Office stations)

@@ -1,0 +1,7 @@
+storm,voltage_group,faults,faults_pct,customers_interrupted,customers_pct,source_id,page,label
+Arwen,EHV,478,5,161578,15,F-E3C,E3C final report PDF p.7 (pie charts),reported
+Arwen,HV,6637,68,934942,83,F-E3C,E3C final report PDF p.7,reported
+Arwen,LV,2626,27,26752,2,F-E3C,E3C final report PDF p.7,reported
+Eunice,EHV,164,2,254621,18,F-E3C,E3C final report PDF p.7,reported
+Eunice,HV,3792,45,1122584,79,F-E3C,E3C final report PDF p.7,reported
+Eunice,LV,4445,53,44041,3,F-E3C,E3C final report PDF p.7,reported
