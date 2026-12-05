@@ -1,0 +1,17 @@
+year,burned_area_ha,number_of_fires,note
+2011,17148,43,EFFIS maps fires >=~30 ha
+2012,0,0,zero as listed (likely not mapped)
+2013,5445,16,
+2014,85,1,
+2015,2127,4,
+2016,1197,9,
+2017,5085,17,
+2018,17689,66,
+2019,28754,111,
+2020,13793,75,
+2021,6236,65,
+2022,20362,151,
+2023,8697,41,
+2024,2262,11,
+2025,47879,181,full-year
+2026,25137,80,to date; read 3 Dec 2026 from EFFIS statistics portal GBR page

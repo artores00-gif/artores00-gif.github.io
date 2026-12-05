@@ -1,0 +1,8 @@
+label,days,minutes_per_week_equiv,min_day,max_day
+June 2024 all 30 days,30,7.0,0.0,4.75
+June 2025 all 30 days,30,7.9,0.0,13.75
+"June 2026, 1-21 Jun",21,4.2,0.0,2.75
+"June 2026, 29-30 Jun",2,0.0,0.0,0.0
+"June 2026 outside 22-28 Jun (1-21, 29-30)",23,3.9,0.0,2.75
+"June 2026, 22-26 Jun (heat)",5,95.6,1.5,48.25
+"June 2026, 22-28 Jun",7,72.2,0.0,48.25
