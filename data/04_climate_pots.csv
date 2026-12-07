@@ -1,0 +1,6 @@
+company,climate_pot_gbp_m,ask_gbp_bn,share_of_ask_pct,one_in_n_of_ask,f_id,status_note
+UK Power Networks,47.7,10.9,0.44,229,"F17,F01",re-checked at source 4 Dec
+National Grid Electricity Distribution,62.0,12.0,0.52,194,"F20,F02",confirmed 4 Dec in NGED plan p33 (GBP 62m; p38 gives GBP 62.1m)
+SPEN with SP ENW,93.9,10.426,0.9,111,"F27,F03",read 4 Dec (CRS p34); GBP 93.91m
+SSEN Distribution,86.0,8.7,0.99,101,"F22,F05",confirmed 4 Dec in SSEN plan p39 (GBP 86m); ask is baseline
+Northern Powergrid,87.7,5.3,1.65,60,"F25,F06",re-checked 4 Dec in Annex 13 (GBP 87.68m)

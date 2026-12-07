@@ -1,0 +1,6 @@
+company_or_area,before_gbp_per_yr,after_gbp_per_yr,change_gbp_per_yr,price_base,f_id,note
+"UK Power Networks (London, South East, East)",111,117,6,real terms; 2027/28 charge to ED3 average,F11,Network charge on a typical bill; about 0.7% of a typical GBP 911 electricity bill (UKPN)
+"National Grid Electricity Distribution (Midlands, South West, South Wales)",113,135,22,2025-26 prices,F12,2027-28 (final ED2 year) to ED3 average
+"Northern Powergrid (North East, Yorkshire, N Lincolnshire)",126,164,38,2025/26 prices,F13,"Confirmed 4 Dec (Our Plan pp6, 14). +38 = +8 Ofgem financing rule, +11 NPg financing proposal, +19 investment (exact 7.81, 11.45, 19.04). Before is about 126 today; after is our sum"
+"SPEN with SP ENW (central and southern Scotland, N West England)",138,158,20,2025/26 prices,F14,"Final ED2 year to ED3 average; typical dual-fuel bill GBP 1,972, so +20 is 1.5%"
+"SSEN Distribution (north of Scotland, central southern England)",,,,flat in real terms until 2030,F15,Company pledge: distribution part flat in real terms until 2030; no GBP figure; subject to Ofgem and government support

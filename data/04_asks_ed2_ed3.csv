@@ -1,0 +1,6 @@
+company,ed2_gbp_bn,ed3_gbp_bn,price_base,stated_increase_on_ed2_pct,f_id,note
+UK Power Networks,6.5,10.9,2025/26 prices,69,F01,ED2 = forecast RIIO-ED2 spend per UKPN
+National Grid Electricity Distribution,7.9,12.0,2025-26 prices,50,F02,NGED page: approximately 50% more than ED2 (GBP 7.9bn)
+SPEN with SP ENW,7.371,10.426,2025/26 prices,41,F03,"GBP 7,371m to GBP 10,426m; excludes a further GBP 244m of possible uncertainty-mechanism spend (F04)"
+SSEN Distribution,6.8,8.7,2025/26 prices,28,F05,"CHANGED 4 Dec (was: price base not stated, ED2 blank). SSEN plan p2, p3, p7: prices 2025/26; baseline GBP 8.7bn (includes GBP 1.3bn already approved), could rise to about GBP 10.2bn; 28% more than the estimated GBP 6.8bn ED2 totex"
+Northern Powergrid,,5.3,2025/26 prices,45,F06,"Confirmed 4 Dec in Our Plan pp4, 13, 14 (price base 2025/26; +45% on ED2, GBP 1,069m a year); implied ED2 about GBP 3.66bn is our calculation (F58)"
