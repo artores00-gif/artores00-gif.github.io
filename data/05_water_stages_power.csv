@@ -1,0 +1,9 @@
+stage,needs_power,what_happens_if_power_lost_without_standby,source_id,page_or_para,label
+Abstraction and source water production,yes,source water production ceases,S4,NWL para 41 (PDF p.14),reported
+Water treatment works,yes,sites without on-site generation fail,S4,NWL para 41,reported
+Water pump stations (to reservoirs and boosted areas),yes,pumping stops; high-ground customers on boosted supply need reliable power,S4;S15,NWL para 41; Ofwat notice para 3.39,reported
+Service reservoirs (stored treated water),no for the draw-down; yes for refilling,water in service reservoirs keeps supplying customers until the reserves are exhausted; then interruptions occur,S4,NWL para 41,reported
+Customers' taps,no,flow while network storage and pressure last,S4,NWL paras 41 and 65,reported
+Sewage pumping stations,yes,pumps stop; chambers fill and may overflow to watercourses,S4,NWL para 41,reported
+Sewage treatment works,yes,treatment fails at sites without generation,S4,NWL para 41,reported
+Control and telemetry (SCADA),yes,fixed telecoms disrupted (SCADA data feeds from sites to the control centre disrupted) and mobile signal disrupted in several areas in Arwen,S4,NWL para 41,reported

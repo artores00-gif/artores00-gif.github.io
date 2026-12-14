@@ -1,0 +1,15 @@
+point_id,date_2007,metric,value,unit,source_id,page_or_para,label,note
+M01,2007-07-22,Mythe works submerged by flood water; controlled shutdown begins,1,event,S1,Pitt final para 11.108 (printed p.193; PDF p.235),reported,Pitt: Sunday 22 July 2007
+M02,2007-07-22,homes kept on mains water by switching some Gloucester areas to another source,20000,properties,S1,para 11.108,reported,Maintained 'throughout the incident'
+M03,2007-07-23,properties without mains water (Tewkesbury and Gloucester),70000,properties,S1,para 11.108,reported,Monday 23 July; 'approximately'
+M04,2007-07-24,properties without mains water (now includes Cheltenham),140000,properties,S1,para 11.108,reported,Tuesday 24 July; 'around'. This is properties not people
+M05,2007-07-23,bottled water delivered to Cheltenham racecourse logistics centre by Monday,900000,litres,S1,para 11.115,reported,Plan was 1 million litres a day from Sunday 22 July
+M06,2007-07-23,bowsers deployed in first 24 hours,100,bowsers,S1,para 11.114,reported,'Initially 100 bowsers in the first 24 hours'
+M07,2007-07-24,bowsers deployed within 36 hours,300,bowsers,S1,para 11.114,reported,
+M08,2007-07-25,bowsers deployed (Wednesday),900,bowsers,S1,para 11.114,reported,'over 900'
+M09,2007-07-27,bottled water sourced in a day (peak),6000000,litres,S1,para 11.115,reported,"Pitt says 'sourced', peaking at six million litres on 27 July; not a delivered figure"
+M10,2007-07-28,mains water restored in phases from this date,1,event,S1,para 11.109,reported,
+M11,2007-08-02,supply restored to all 140000 properties,140000,properties,S1,para 11.109,reported,11 days after 22 July
+M12,2007-08-07,declared fit to drink,1,event,S1,para 11.109,reported,16 days after 22 July (17 if both end days are counted)
+M13,peak day not given,peak: bowsers in excess of 1400 at over 1100 locations,1400,bowsers,S1,para 11.114,reported,'At the peak of the incident'; Pitt gives no date for the peak
+M14,2007-07-22,people without drinking water headline,350000,people,S1,para 14.1 and 14.3 (printed p.237; PDF p.279),reported,'up to 17 days'. Executive summary ES.71 says 'more than two weeks'

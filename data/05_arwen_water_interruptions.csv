@@ -1,0 +1,10 @@
+point_id,date_time_uk,metric,value,unit,source_id,page_or_para,label,note
+A01,2021-11-26 to 2021-12-07,incidents of supply interruption linked to Arwen,830,incidents,S4,NWL report para 87 (PDF p.28),reported,Company count; 8pm 26 Nov to 12:25pm 7 Dec
+A02,2021-11-26 to 2021-12-07,properties interrupted,25000,properties,S4,para 87,reported,'almost 25000'
+A03,2021-11-26 to 2021-12-07,properties without supply more than 12 hours,5500,properties,S4,para 87,reported,'over 5500'
+A04,2021-11-28 14:00,peak properties off supply at one time,8000,properties,S4,para 53 (PDF p.18),reported,'approximately 8000' (company data)
+A05,2021-11-28 22:00,more than half of those restored by this time,1,time marker,S4,para 53,reported,
+A06,2021-11-30 09:00,properties still interrupted,1200,properties,S4,para 53,reported,'roughly 1200'
+A07,2021-12-07 12:00,all interruptions restored by,1,time marker,S4,para 54,reported,Includes airlocks after long power outages; company counts conservatively
+A08,2021-11-26,share of customers who lost supply because of a power loss,95,percent,S4,para 40 (PDF p.12),reported,'Roughly 95%'
+A09,2021-11-26,strategic storage before the storm in the affected areas,24,hours (more than),S4,para 65 (PDF p.23),reported,'More than 24 hours storage and/or reservoirs at or above 90% full'
