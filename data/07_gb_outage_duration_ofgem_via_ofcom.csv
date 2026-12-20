@@ -1,0 +1,8 @@
+duration_band,y2018_19_pct,y2019_20_pct,y2020_21_pct,y2021_22_pct,y2022_23_pct,source_id,locator,label,note
+3 minutes to 1 hour,65,66,67,61,65,S3,CFI Annex 2 Table 1 (printed p.61; PDF p.61),reported,"Ofgem data (NaFIRS) supplied to Ofcom: share of GB domestic power interruptions of 3 minutes or longer"
+1 to 2 hours,19,18,18,17,19,S3,same,reported,
+2 to 3 hours,6,6,6,6,6,S3,same,reported,
+3 to 6 hours,6,6,6,7,6,S3,same,reported,
+6 to 12 hours,3,3,3,4,3,S3,same,reported,
+12 to 18 hours,0,0,0,1,0,S3,same,reported,"Rounded; 2021-22 includes Storm Arwen"
+18 hours or more,0,0,0,3,0,S3,same,reported,"Rounded; 2021-22 includes Storm Arwen. Columns do not sum to exactly 100 because of rounding. Outages under 3 minutes are excluded."

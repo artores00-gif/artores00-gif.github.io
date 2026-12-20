@@ -1,0 +1,26 @@
+series,year,value,unit,F-ID
+Landline (fixed) outgoing call minutes,2014,81.7,billion minutes,F60
+Landline (fixed) outgoing call minutes,2021,40.3,billion minutes,F60
+Landline (fixed) outgoing call minutes,2024,18.0,billion minutes,F60
+Landline (fixed) outgoing call minutes,2025,15,billion minutes,F62
+Mobile outgoing call minutes,2014,137.3,billion minutes (DERIVED: 219 total minus 81.7 landline; not stated by Ofcom),F61
+Mobile outgoing call minutes,2020,190,billion minutes (peak),F61
+Mobile outgoing call minutes,2023,164.8,billion minutes,F61
+Mobile outgoing call minutes,2024,157.7,billion minutes,F61
+Mobile outgoing call minutes,2025,149,billion minutes,F62
+Total landline plus mobile call minutes,2014,219,billion minutes,F61
+Total landline plus mobile call minutes,2024,175.7,billion minutes,F61
+Total landline plus mobile call minutes,2025,164,billion minutes,F62
+Share of call minutes started on mobile,2023,88,per cent,F62
+Share of call minutes started on mobile,2024,90,per cent,F62
+Share of call minutes started on mobile,2025,91,per cent,F62
+UK landline connections (all lines incl. business and VoIP),2020,33,million (Q4),F64
+UK landline connections (all lines incl. business and VoIP),2025,22,million (Q3),F64
+UK fixed voice connections,2025,21.4,million (end of year),F64
+Household take-up of fixed telephony (range),2009,82-87,per cent (range 2009-2017 only; no yearly values),F65
+Household take-up of fixed telephony (range),2017,82-87,per cent (range 2009-2017 only; no yearly values),F65
+Residential landlines on the old PSTN,2024,5.2,million (July),F70
+Residential landlines on the old PSTN,2025,3.2,million (July),F70
+Adults owning and using a landline for outgoing calls,2025,25,per cent of adults 16+,F66
+Adults 65+ owning and using a landline for outgoing calls,2025,60,per cent,F67
+Adults under 65 owning and using a landline for outgoing calls,2025,15,per cent,F67
