@@ -1,0 +1,13 @@
+date_UK(GMT),lowest_metered_wind_16-20_MW,half_hour_start_UTC,metered_wind_mean_16-20_MW,INDO_demand_at_that_half_hour_MW,half_hours_present,TEMP_reading_16:45_degC,note
+2026-11-28,12306,17:30,13095,38316,8,5.5,
+2026-11-29,11233,16:00,12293,36479,8,6.3,
+2026-11-30,17372,18:00,17704,38842,8,8.9,
+2026-12-01,15051,19:30,15855,35601,8,10.9,
+2026-12-02,4750,17:30,5056,40603,8,10.5,
+2026-12-03,4311,16:00,4584,40226,8,7.8,
+2026-12-04,5148,16:00,5800,38220,8,8.1,
+2026-12-05,3644,19:30,4640,34436,8,8.8,
+2026-12-06,4534,19:30,5054,35648,8,8.5,
+2026-12-07,6187,18:30,6363,40394,8,8.4,
+2026-12-08,10598,16:30,11879,39587,8,8.4,re-pulled 9 Dec; 17:00 wind 11028 MW; 18-21 EMN cancelled 16:00 before it began
+2026-12-09,,,,,0 of 8,,evening not yet published at pull (data ends 10:00 UTC on 9 Dec; metered wind 14.2-17.4 GW overnight and morning); no EMN or CMN 8 Dec 16:00 to 9 Dec pull. recheck after 20:00

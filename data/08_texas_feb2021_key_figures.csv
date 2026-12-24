@@ -1,0 +1,27 @@
+id,figure,value,unit,source,locator,label,note
+T01,ERCOT peak firm load shed,20000,MW,FERC-NERC-RE staff report Nov 2021,synopsis (report p.14-15),reported,"at 7 p.m. 15 Feb 2021; shed lasted nearly three consecutive days"
+T02,Combined manual firm load shed ERCOT+SPP+MISO,23418,MW,FERC-NERC-RE staff report Nov 2021,p.9,reported,"largest controlled firm load shed in US history; ERCOT part is the 20000"
+T03,ERCOT average generation outages 15-17 Feb,34000,MW,FERC-NERC-RE staff report Nov 2021,p.8 and synopsis,reported,"for over two days; nearly half of ERCOT's 69871 MW winter peak record"
+T04,ERCOT winter peak record,69871,MW,FERC-NERC-RE staff report Nov 2021,synopsis,reported,"set 8 p.m. 14 Feb 2021"
+T05,Time ERCOT had to avert trip of about 17000 MW of generators,9,minutes,FERC-NERC-RE staff report Nov 2021,synopsis,reported,"frequency stayed below the generator trip level for over four minutes; complete blackout was possible"
+T06,People in Texas who lost power,4500000,people (more than),FERC-NERC-RE staff report Nov 2021,p.9 and footnote 7,reported but secondary,"report cites a Houston Chronicle article for this figure; not an official customer count (UNCONFIRMED as an official count)"
+T07,Longest time without power,4,days,FERC-NERC-RE staff report Nov 2021,p.9,reported,"some went without power for as long as four days; below-freezing for over six days"
+T08,Deaths: FERC-NERC statement,210,at least,FERC-NERC-RE staff report Nov 2021,p.9,reported,"cites Houston Public Media July 2021; superseded by DSHS 246"
+T09,Deaths: Texas DSHS final confirmed,246,deaths,Texas DSHS mortality surveillance report 31 Dec 2021,p.1,reported,"confirmed as of 27 Oct 2021; 77 counties; deaths 11 Feb-4 Jun 2021; medical-certifier verified"
+T10,Share of gas-fired units among units with outages/derates/failures to start,58,percent,FERC-NERC-RE staff report Nov 2021,p.15,reported,"1045 units; 4124 outages; wind 27 percent; coal 6; solar 2"
+T11,Outages caused by freezing issues,44.2,percent,FERC-NERC-RE staff report Nov 2021,p.15,reported,"fuel issues 31.4 percent; gas fuel supply issues 27.3 percent of all"
+T12,US Lower 48 gas production fall 8-17 Feb,28,percent,FERC-NERC-RE staff report Nov 2021,p.12-13,reported,
+T13,Texas+Oklahoma+Louisiana gas production decline at lowest point 17 Feb,21,Bcf/d,FERC-NERC-RE staff report Nov 2021,p.12-13,reported,"more than 50 percent below January 2021 average"
+T14,Gas production decline on 14 Feb from freezing or freeze shut-ins,52.2,percent,FERC-NERC-RE staff report Nov 2021,gas production section (text near report p.100),reported,"18.1 percent from loss of power (load shed plus local line outages); 18.2 percent combined"
+T15,Gas facilities not protected as critical load,most,qualitative,FERC-NERC-RE staff report Nov 2021,p.155,reported,"most surveyed production and processing facilities not identified as critical load; load shed cut power to some, extent unknown"
+T16,Processing plants with some alternative power (of 50 that responded),16,plants,FERC-NERC-RE staff report Nov 2021,footnote 137,reported,
+T17,Maximum simultaneous import over ERCOT DC ties,1220,MW,FERC-NERC-RE staff report Nov 2021,p.24-25,reported,"820 MW via North and East ties to the Eastern Interconnection; rest via two ties to Mexico"
+T18,MISO + SPP imports in same event,13000,MW (nearly),FERC-NERC-RE staff report Nov 2021,footnote 197,reported,
+T19,Community public water systems in Texas,4647,systems,TCEQ After-Action Review summary GI-598 (May 2021),p.1,reported,
+T20,Systems under boil water notice at peak (19 Feb),1985,systems,TCEQ GI-598,p.1,reported,"nearly 40 percent of community systems"
+T21,Population under boil water notice at peak (18 Feb),16351788,people,TCEQ GI-598,p.1,reported,"FERC-NERC separately says over 14 million ordered to boil water in cities including Austin Houston San Antonio"
+T22,Boil-notice systems subject to emergency power or preparedness rules,1103,systems (55 percent),TCEQ GI-598,p.1,reported,
+T23,Small boil-notice systems (under 3300 population),1545,systems (78 percent),TCEQ GI-598,p.1,reported,
+T24,Conditions TCEQ lists behind boil notices,"loss of power; loss of pressure; damaged equipment; dangerous road conditions",text,TCEQ GI-598,p.1,reported,"TCEQ does not apportion by cause in this summary"
+T25,Texans losing power or water (state review),almost 11 million,homes and businesses,Sunset Advisory Commission staff report executive summary Nov 2022 (PUC/ERCOT/OPUC),p.1,reported,"power or water, not power alone"
+T26,Denton lost gas supply and then cut power to nursing homes and water pumping stations,1,example,FERC-NERC-RE staff report Nov 2021,p.10 (cites City of San Antonio CEP report),reported (secondary within report),"small cross-utility loop example"

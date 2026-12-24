@@ -1,0 +1,21 @@
+id,figure,value,unit,locator,label,note
+W01,Base case de-rated margin,5.9,GW,Key Messages p.4; De-rated Margin p.8,reported,"9.5 percent of average cold spell (ACS) peak demand. NESO's news page calls it operational surplus; the report calls it de-rated margin. NESO says it is not a forecast of the minimum on any day (p.7)"
+W02,Loss of load expectation (LOLE),<0.1,hours per year,Key Messages p.4; p.8,reported,"Reliability Standard is 3 hours per year (p.7)"
+W03,Sensitivity: high demand (90th percentile),4.7,GW (7.3 percent); LOLE <0.1,Table 1 p.9,reported,
+W04,Sensitivity: 2 GW less de-rated generation or interconnector imports,4.4,GW (7.1 percent); LOLE <0.2,Table 1 p.9,reported,
+W05,Sensitivity: 3 GW less,3.7,GW (6.0 percent); LOLE <0.4,Table 1 p.9,reported,
+W06,Sensitivity: 4 GW less,3.1,GW (5.0 percent); LOLE <1,Table 1 p.9,reported,"all within the 3 hours per year standard"
+W07,Previous (June Early View) margin as stated by NESO,6.1,GW (10.0 percent),p.8,reported,"use NESO's own 6.1; the 5.5 GW in video 1's research note came from press"
+W08,ACS peak demand implied,62.1,GW,5.9 / 0.095,our calculation,"modelling basis, not what grid apps show"
+W09,Tight days most likely,December or January excluding Christmas,text,Key Messages p.4; p.11,reported,
+W10,Interconnector role in stress,"imports assumed in line with Capacity Market de-rating factor; 'imports will be available when required'",text,p.19-20,reported,"GB expected to be a net importer (GB prices at premium to France, p.4)"
+W11,Interconnector capacity listed,10.3,GW (nameplate),Glossary + Table 2,our calculation,"BritNed 1, ElecLink 1, IFA 2, IFA2 1, Nemo 1, NSL 1.4, Viking 1.4, Greenlink 0.5, Moyle 0.5, EWIC 0.5"
+W12,EU gas storage 30 Sep 2026,72,percent full,p.23,reported,"11 points below 2025; 17 below 10-year average; EU 80 percent target unlikely by 1 Dec"
+W13,Demand Flexibility Service,"moved from an enhanced action service to an in-merit margin tool",text,Glossary,reported,
+W14,Gas context,"conflict in Middle East; effective closure of Strait of Hormuz constrains LNG; higher and more volatile gas and power prices",text,p.3-4,reported,
+W15,National Gas 1-in-20 peak gas demand,493,mcm/d,National Gas Gas Winter Outlook Oct 2026 Table 5,reported,"482 last winter"
+W16,National Gas peak supply capability,592,mcm/d,Table 5,reported,"565 last winter"
+W17,National Gas 1-in-20 supply margin,99,mcm/d,Table 5,reported,"83 last winter"
+W18,National Gas N-1 margin (loss of largest NTS asset = 81 mcm/d),18,mcm/d,Table 5,reported,"11 last winter"
+W19,Rough storage in supply capability,excluded,text,supply section,reported,"no injections over summer"
+W20,GB storage withdrawal capability,113,mcm/d,Table 5,reported,"112 last winter"

@@ -1,0 +1,11 @@
+publish_time_utc_(=UK_in_Dec),message_kind,notice_period_date,period_from,period_to,shortfall_MW,contingency_MW,generation_excluded_system_constraints_MW,stated_issue_time_in_text,next_review_time,note
+2026-12-06T23:26:00Z,issued_or_updated,07/12/2026,07:00,12:00,1700,820,3200,06/12/2026 23:20,08:00,
+2026-12-07T06:17:00Z,issued_or_updated,07/12/2026,07:00,12:00,770,120,3200,07/12/2026 06:10,10:30,
+2026-12-07T11:27:00Z,cancelled,07/12/2026,07:00,12:00,,,,07/12/2026 10:50,,period read from the cancellation text (07:00-12:00 notice)
+2026-12-07T21:15:00Z,issued_or_updated,08/12/2026,07:00,12:00,2632,990,2200,07/12/2026 21:16,06:00,
+2026-12-07T21:21:00Z,issued_or_updated,08/12/2026,12:00,21:00,1346,1000,3900,07/12/2026 21:21,10:00,
+2026-12-08T06:12:00Z,issued_or_updated,08/12/2026,07:00,12:00,700,0,1400,08/12/2026 06:13,10:00,
+2026-12-08T09:46:00Z,cancelled,08/12/2026,07:00,12:00,,,,08/12/2026 09:40,,period read from the cancellation text (07:00-12:00 notice)
+2026-12-08T10:41:00Z,issued_or_updated,08/12/2026,18:00,21:00,961,450,2900,08/12/2026 10:30,14:00,
+2026-12-08T14:18:00Z,issued_or_updated,08/12/2026,18:00,21:00,1304,0,3100,08/12/2026 14:20,19:00,
+2026-12-08T15:59:00Z,cancelled,08/12/2026,18:00,21:00,,,,08/12/2026 16:00,,period read from the cancellation text (18:00-21:00 notice); text lists warnings still in force: None (so the 12:00-21:00 EMN was no longer in force either; no separate cancellation message for it)

@@ -1,0 +1,8 @@
+publish_time_utc,type,kind,shortfall_mw,contingency_mw,excluded_constraints_mw,period_from,period_to,period_date,cm_transmission_demand_and_operating_margin_mw,cm_aggregate_bm_capacity_mw
+2025-01-07T20:29:00Z,ELECTRICITY MARGIN NOTICE,issue,1700,1000,300,16:00,19:00,08/01/2025,,
+2025-01-08T06:59:00Z,ELECTRICITY MARGIN NOTICE,issue,1700,900,0,16:00,19:00,08/01/2025,,
+2025-01-08T11:58:00Z,ELECTRICITY MARGIN NOTICE,issue,1120,448,0,16:00,19:00,08/01/2025,,
+2025-01-08T12:04:00Z,CAPACITY MARKET NOTICE,issue,,,,,,,44695,44910.815
+2025-01-08T12:23:00Z,CAPACITY MARKET NOTICE,issue,,,,,,,44695,44910
+2025-01-08T12:35:00Z,CAPACITY MARKET NOTICE,cancellation,,,,,,,,
+2025-01-08T16:19:00Z,ELECTRICITY MARGIN NOTICE,cancellation,,,,,,,,
