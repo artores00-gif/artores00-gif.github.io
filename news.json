@@ -1,0 +1,108 @@
+{
+ "heading": "News",
+ "title": "News · Artores",
+ "description": "Short, dated and sourced updates on how Britain's power, water, telecoms and transport are coping with a changing climate.",
+ "html": "<p class=\"ac-dek\">Short, dated and sourced updates on the resilience of Britain's power, water, telecoms and transport.</p>",
+ "items": [
+  {
+   "dateISO": "2026-12-24",
+   "date": "Thu 24 Dec 2026",
+   "kind": "Water",
+   "title": "Drought persists across much of England despite some reservoir recovery",
+   "text": "Reservoir storage rose to 68.9% in the week to 17 December, still 15.6 points below average. Eleven Environment Agency areas remain in drought, and nine water companies have hosepipe bans in place across all or part of their areas.",
+   "source": "Environment Agency",
+   "url": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-11-to-17-december-2026",
+   "related": ""
+  },
+  {
+   "dateISO": "2026-12-17",
+   "date": "Thu 17 Dec 2026",
+   "kind": "Weather and climate",
+   "title": "Met Office expects 2026 to be the UK's warmest year on record",
+   "text": "The provisional forecast puts the UK's 2026 average near 10.24°C, above the 2025 record of 10.10°C. Records are also expected for England and Wales. Heat affects water demand, power networks and railways. Fuller figures are due on 4 January.",
+   "source": "Met Office",
+   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2026-will-be-the-uks-warmest-year-on-record",
+   "related": "heatwave-2026"
+  },
+  {
+   "dateISO": "2026-12-15",
+   "date": "Tue 15 Dec 2026",
+   "kind": "Policy",
+   "title": "Defra plans targeted mandatory reporting on climate adaptation",
+   "text": "In the next round of adaptation reporting, some reports will become mandatory to fill gaps in coverage. England's strategic authorities will be included. The reports show how organisations running key services are preparing for climate risks.",
+   "source": "Defra",
+   "url": "https://www.gov.uk/government/consultations/climate-adaptation-reporting-plans-for-the-fifth-round",
+   "related": ""
+  },
+  {
+   "dateISO": "2026-12-10",
+   "date": "Thu 10 Dec 2026",
+   "kind": "Power",
+   "title": "Government publishes an Energy Resilience Strategy for Great Britain",
+   "text": "The strategy covers understanding risks, designing them out and recovering from disruption. It expects the energy sector to withstand plausible hazards linked to 2°C of global warming by 2050, including in the design of future networks.",
+   "source": "Department for Energy Security and Net Zero",
+   "url": "https://www.gov.uk/government/publications/energy-resilience-strategy",
+   "related": "storm-arwen"
+  },
+  {
+   "dateISO": "2026-12-10",
+   "date": "Thu 10 Dec 2026",
+   "kind": "Weather and climate",
+   "title": "Met Office forecasts 2027 will very likely set a global heat record",
+   "text": "The central estimate is 1.70°C above the 1850 to 1900 average, within a range of 1.58°C to 1.82°C. Greenhouse gases drive the long-term warming, and a very strong El Niño is expected to add a temporary boost.",
+   "source": "Met Office",
+   "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/2027-heading-for-a-global-temperature-record",
+   "related": "el-nino-winter"
+  },
+  {
+   "dateISO": "2026-12-09",
+   "date": "Wed 9 Dec 2026",
+   "kind": "Policy",
+   "title": "Climate advisers say Scotland's risks are outpacing adaptation action",
+   "text": "The Climate Change Committee found 12 of 26 assessable indicators on track, and none for health. More than 400,000 properties are at risk of flooding. It wants faster action on drought, to protect water supplies.",
+   "source": "Climate Change Committee",
+   "url": "https://www.theccc.org.uk/2026/12/09/scotland-makes-progress-on-planning-for-climate-change-but-risks-are-still-outpacing-action/",
+   "related": ""
+  },
+  {
+   "dateISO": "2026-12-08",
+   "date": "Tue 8 Dec 2026",
+   "kind": "Policy",
+   "title": "England's flood and coastal erosion strategy opens for consultation",
+   "text": "The Environment Agency is updating the national strategy, last published in 2020, to reflect current risks. It asks for views on objectives and measures to improve resilience over coming decades. The consultation closes on 12 January 2027.",
+   "source": "Environment Agency",
+   "url": "https://www.gov.uk/government/consultations/national-flood-and-coastal-erosion-risk-management-strategy-for-england---consultation",
+   "related": ""
+  },
+  {
+   "dateISO": "2026-12-07",
+   "date": "Mon 7 Dec 2026",
+   "kind": "Transport",
+   "title": "Blocked drain contributed to Shap landslip and train derailment",
+   "text": "Investigators found that a blocked drain let water run down an already saturated cutting, which failed in November 2025. A passenger train hit the debris. They recommend better management of drainage and earthwork risks in extreme weather.",
+   "source": "Rail Accident Investigation Branch",
+   "url": "https://www.gov.uk/raib-reports/report-15-slash-2026-derailment-of-a-passenger-train-at-shap",
+   "related": ""
+  },
+  {
+   "dateISO": "2026-12-04",
+   "date": "Fri 4 Dec 2026",
+   "kind": "Power",
+   "title": "Ofgem approves 16 long duration electricity storage projects",
+   "text": "The projects add 7.65GW of capacity, using pumped hydro, compressed air and batteries. Storage that lasts for hours or longer can help the grid cover periods when wind and solar output is low. Each project must still meet set milestones.",
+   "source": "Ofgem",
+   "url": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
+   "related": "four-grid-warnings"
+  },
+  {
+   "dateISO": "2026-12-01",
+   "date": "Tue 1 Dec 2026",
+   "kind": "Telecoms",
+   "title": "Ofcom: about 7% of mobile masts have two hours of backup power",
+   "text": "Ofcom's annual network report counts roughly 20 masts per 100,000 premises with at least two hours of backup. Coverage varies by nation and region. This matters in long power cuts, when households may depend on mobile phones for help.",
+   "source": "Ofcom",
+   "url": "https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/multi-sector/infrastructure-research/connected-nations-2026/connected-nations-uk-report-2026.pdf",
+   "related": "phone-signal-power-cut"
+  }
+ ]
+}
