@@ -1,0 +1,5 @@
+management_catchment,river_basin_district,2050s_central_pct,2050s_higher_central_pct,2050s_upper_end_pct,2080s_central_pct,2080s_higher_central_pct,2080s_upper_end_pct,example_for,source_id,note
+Lune,North West,30,38,58,49,61,92,Lancaster (Caton Road),F20,EA spreadsheet version 21 Mar 2022; baseline 1981-2000; 2050s = 2040-2069; 2080s = 2070-2125
+Eden and Esk,Solway Tweed,27,35,56,47,61,94,Carlisle,F20,same
+Gloucestershire and the Vale,Thames,11,19,43,26,41,84,Walham / Castle Meads area (our mapping; check the catchment before use),F20,same
+Severn Uplands,Severn,18,24,40,33,43,68,upper Severn,F20,same

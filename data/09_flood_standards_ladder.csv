@@ -1,0 +1,7 @@
+standard,annual_chance_pct,one_in,applies_to,source_id,status
+Planning Flood Zone 3a design flood (river),1,100,land in England (video 4 F14),F14 (video 4),confirmed
+ETR 138 Level 2 (primary substations; river),1,100,primary substations typically 5000-30000 customers,F09,confirmed (ENA 2015 wording)
+ETR 138 Level 2 (primary substations; sea),0.5,200,primary substations,F09,confirmed
+Pitt Review suggested minimum for critical infrastructure,0.5,200,critical infrastructure,F07,confirmed
+ETR 138 Level 1 (grid substations),0.1,1000,grid substations typically 50000-500000 customers,F09,confirmed
+NFRR 2016 Level 1 for sites serving over 10000,0.1,1000,sites serving more than 10000 customers (ENWL reading of NFRR),F15,confirmed (via operator policy)

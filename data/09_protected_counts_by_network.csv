@@ -1,0 +1,12 @@
+network,measure,value,unit,period,source_id,label,note
+ENWL (Electricity North West),major substations flood-protected,67,substations,2010 to 2024,F28,reported,"company statement; £30m"
+ENWL,HV substations flood-protected,15,substations,2010 to 2024,F28,reported,"same sentence"
+ENWL,total of the two counts,82,substations,2010 to 2024,F28,our sum,"67 + 15"
+ENWL,spend on the above,30000000,GBP,2010 to 2024,F28,reported,
+ENWL,major substations protected in DPCR5,31,substations,to 2013/14,F30,reported,"£6.8m"
+ENWL,sites committed for RIIO-ED2,36,sites,2023-28,F29,reported (forecast),"15 upgrades + 21 new; 345000 customers; forecast £3.6m"
+ENWL,grid and primary substations assessed,524,substations,2020s,F27,reported,"300 desktop flagged; 44 detailed; 36 need work"
+NGET (transmission),grid sites needing surface-water works to meet ETR 138,59,sites,to 31 Mar 2026 / end 2026,F31,reported,"33 funded in the 2023 MSIP decision"
+NGET,sites funded in MSIP decision,33,sites,by end 2026,F31,reported,"Ofgem allowed £3.03m of £4.06m requested"
+All 14 DNOs,Ofgem modelled flood mitigation cost for RIIO-ED2,63000000,GBP,2023-28,F21,reported (Ofgem cost model),"DNOs forecast £72m; 2020/21 prices; all site flood mitigation, not only ETR 138"
+NATIONAL COUNT,substations protected since 2007,,,,F22,not found,"no ENA / Ofgem / Defra count in anything read"
