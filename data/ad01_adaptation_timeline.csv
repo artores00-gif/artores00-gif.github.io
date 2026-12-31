@@ -1,0 +1,15 @@
+date,kind,item,event,status,source
+2008-11-26,law,Climate Change Act 2008,Royal Assent,done,legislation.gov.uk
+2012-01-26,CCRA,CCRA1 (Government report),published,done,gov.uk
+2013-07-01,NAP,"NAP1 (2013-2018), England",published,done,gov.uk
+2017-01-18,CCRA,CCRA2 (UK Climate Change Risk Assessment 2017),published,done,gov.uk
+2018-07-19,NAP,"NAP2 (2018-2023), England",published,done,gov.uk
+2022-01-17,CCRA,CCRA3 (UK Climate Change Risk Assessment 2022),published,done,gov.uk
+2023-07-17,NAP,"NAP3 (2023-2028), England",published,done,gov.uk
+2025-10-15,advice,CCC advises: at minimum prepare for 2C by 2050,letter,done,"CCC letter, 15 Oct 2025"
+2026-07-13,assumption,Government adopts minimum 2C by 2050 planning assumption,"announced (also in Farming Roadmap, 24 Jun 2026)",done,"Defra blog and Hansard, 13 Jul 2026"
+2027-01,CCRA,CCRA4,due to be laid by January 2027 (Met Office: early 2027),due,"CCC, A Well-Adapted UK, May 2026; Met Office blog, 22 May 2026"
+2028,NAP,NAP4 (objectives to 2033),due 2028,due,"Defra blog and Hansard, 13 Jul 2026"
+2029-12,ARP,ARP5 reports (fifth adaptation reporting round),due by December 2029,due,"Defra blog, 15 Dec 2026"
+2032,CCRA,CCRA5,due 2032,due,"Defra blog, 15 Dec 2026"
+2050,horizon,"2C minimum planning level (global warming level, not a UK temperature)",planning horizon,horizon,"CCC letter, 15 Oct 2025; Defra blog, 13 Jul 2026"

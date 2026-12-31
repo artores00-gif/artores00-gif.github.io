@@ -1,0 +1,8 @@
+budget,start_year,end_year,period,total_mtco2e,average_mtco2e_per_year,pct_below_1990_official_statement,pct_source,includes_ias,basis,plot_against_column,instrument
+1,2008,2012,2008-2012,3018,603.6,~23,gov.uk guidance,no,excludes international aviation and shipping,uk_ghg territorial_excl_ias,Carbon Budgets Order 2009
+2,2013,2017,2013-2017,2782,556.4,~30,gov.uk guidance,no,excludes international aviation and shipping,uk_ghg territorial_excl_ias,Carbon Budgets Order 2009
+3,2018,2022,2018-2022,2544,508.8,~38,gov.uk guidance,no,excludes international aviation and shipping,uk_ghg territorial_excl_ias,Carbon Budgets Order 2009
+4,2023,2027,2023-2027,1950,390.0,~51,gov.uk guidance,no,excludes international aviation and shipping,uk_ghg territorial_excl_ias,Carbon Budget Order 2011
+5,2028,2032,2028-2032,1725,345.0,57,"HM Government response to CCC 2017 progress report, p.6",no,excludes international aviation and shipping,uk_ghg territorial_excl_ias,Carbon Budget Order 2016
+6,2033,2037,2033-2037,965,193.0,~76,gov.uk guidance,yes,includes UK share of international aviation and shipping,uk_ghg territorial_plus_ias,Carbon Budget Order 2021
+7,2038,2042,2038-2042,535,107.0,~87,gov.uk guidance,yes,includes UK share of international aviation and shipping,uk_ghg territorial_plus_ias,Carbon Budget Order 2026 (SI 2026/695)

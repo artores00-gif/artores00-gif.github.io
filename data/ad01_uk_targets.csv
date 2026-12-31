@@ -1,0 +1,4 @@
+year,label,pct_below_1990,implied_level_mtco2e,level_kind,basis,legal_status,source
+2030,First NDC,68,255.0,DESNZ implied level,"net GHG, excludes IAS; UK plus Crown Dependencies and Overseas Territories in ratification; F-gas base 1995","international pledge (Paris Agreement), not in the Climate Change Act","DESNZ final statistics 1990-2024, table 2.2"
+2035,Second NDC,81,151.4,calculated: 0.19 x 796.8 base,"net GHG, excludes IAS; same scope as first NDC","international pledge (Paris Agreement), not in the Climate Change Act","DESNZ final statistics 1990-2024, table 2.2 (81% and base)"
+2050,Net zero,100,0,net zero,net UK carbon account; IAS counted for budgetary periods from 2033 (SI 2026/727),law: Climate Change Act 2008 s.1 as amended 2019,gov.uk carbon budgets guidance; SI 2026/727
