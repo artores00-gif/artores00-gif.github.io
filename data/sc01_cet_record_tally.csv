@@ -1,0 +1,11 @@
+block,record_warm_days,record_cold_days,ties_note
+1772-1801,22,55,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1802-1831,25,70,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1832-1861,22,80,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1862-1891,23,67,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1892-1921,35,57,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1922-1951,51,22,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1952-1981,36,25,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1982-2011,88,15,ties counted for each holder; 29 Feb dropped; records over 1772-2025
+1996-2025,135,6,ties counted for each holder; 29 Feb dropped; records over 1772-2025; overlaps 1982-2011
+2026 to 2026-12-09 (not in blocks),18,0,days equalling or beating the 1772-2025 record for their calendar day
