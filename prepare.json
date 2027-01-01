@@ -1,0 +1,2380 @@
+{
+ "title": "Get ready: UK advice for floods, storms, heat and power cuts | Artores",
+ "description": "Calm, practical advice for eight kinds of UK emergency. What to do before, during and after, with a link to the official source for every step.",
+ "heading": "Get ready",
+ "html": "<p class=\"ac-dek\">Calm, practical advice for when the weather, the power or the water lets you down.</p><p>Each page covers what to do before, during and after, and answers the \"what if\" questions people really ask. Every step links to the official page it came from.</p>",
+ "now": {
+  "heading": "Is it happening now?",
+  "html": "<p>If anyone is in danger, call <a href=\"tel:999\"><b>999</b></a>. Then check the live warnings. We do not copy them here, because they change by the hour.</p><ul class=\"ac-res\"><li><a href=\"https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings\" target=\"_blank\" rel=\"noopener\">Met Office weather warnings</a><span class=\"ac-small\">All of the UK</span></li><li><a href=\"https://check-for-flooding.service.gov.uk/\" target=\"_blank\" rel=\"noopener\">Flood warnings</a><span class=\"ac-small\">England. Links to the other nations</span></li><li><a href=\"https://www.gov.uk/alerts\" target=\"_blank\" rel=\"noopener\">Emergency alerts</a><span class=\"ac-small\">All of the UK</span></li></ul>"
+ },
+ "pickHeading": "Pick a hazard",
+ "area": {
+  "heading": "Check where you live",
+  "text": "Flood maps, warnings and water companies differ around the UK. Type your postcode, or just the first half, and we will show the right official pages.",
+  "privacy": "Your postcode stays in your browser. We do not send it or save it. Some of these pages will ask you for it again.",
+  "label": "Your postcode",
+  "button": "Show my links",
+  "unknown": "We do not recognise that UK postcode. Check it and try again.",
+  "outside": "That is a Jersey, Guernsey or Isle of Man postcode. Our links cover the UK only.",
+  "border": "Your postcode district crosses a border, so here are the links for both nations.",
+  "links": [
+   {
+    "what": "Long-term flood risk",
+    "England": {
+     "label": "Check your long-term flood risk",
+     "url": "https://www.gov.uk/check-long-term-flood-risk",
+     "by": "GOV.UK"
+    },
+    "Wales": {
+     "label": "Check your flood risk by postcode",
+     "url": "https://naturalresources.wales/flooding/check-your-flood-risk-by-postcode/?lang=en",
+     "by": "Natural Resources Wales"
+    },
+    "Scotland": {
+     "label": "Flood maps",
+     "url": "https://map.sepa.org.uk/floodmaps",
+     "by": "Scottish Environment Protection Agency"
+    },
+    "Northern Ireland": {
+     "label": "Check the risk of flooding in your area",
+     "url": "https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area",
+     "by": "nidirect"
+    }
+   },
+   {
+    "what": "Flood warnings",
+    "England": {
+     "label": "Sign up for flood warnings",
+     "url": "https://www.gov.uk/get-flood-warnings",
+     "by": "GOV.UK. Free, by phone, text or email"
+    },
+    "Wales": {
+     "label": "Sign up for flood warnings",
+     "url": "https://naturalresources.wales/flooding/sign-up-to-receive-flood-warnings/?lang=en",
+     "by": "Natural Resources Wales. Free"
+    },
+    "Scotland": {
+     "label": "Sign up to Floodline",
+     "url": "https://myfloodline.sepa.scot/register",
+     "by": "Scottish Environment Protection Agency"
+    },
+    "Northern Ireland": {
+     "label": "Met Office weather warnings",
+     "url": "https://weather.metoffice.gov.uk/warnings-and-advice/uk-warnings",
+     "by": "We found no flood warning sign-up for Northern Ireland"
+    }
+   },
+   {
+    "what": "Power",
+    "England": {
+     "label": "Find your power network",
+     "url": "https://www.powercut105.com/",
+     "by": "Power Cut 105. In a power cut, call 105 free"
+    },
+    "Wales": {
+     "label": "Find your power network",
+     "url": "https://www.powercut105.com/",
+     "by": "Power Cut 105. In a power cut, call 105 free"
+    },
+    "Scotland": {
+     "label": "Find your power network",
+     "url": "https://www.powercut105.com/",
+     "by": "Power Cut 105. In a power cut, call 105 free"
+    },
+    "Northern Ireland": {
+     "label": "Power cut information",
+     "url": "https://www.nienetworks.co.uk/power-cuts",
+     "by": "NIE Networks, 03457 643 643"
+    }
+   },
+   {
+    "what": "Water",
+    "England": {
+     "label": "Find your water company",
+     "url": "https://www.water.org.uk/customers/find-your-supplier",
+     "by": "Water UK. Another firm runs the search for them"
+    },
+    "Wales": {
+     "label": "Find your water company",
+     "url": "https://www.water.org.uk/customers/find-your-supplier",
+     "by": "Water UK. Another firm runs the search for them"
+    },
+    "Scotland": {
+     "label": "Water supply questions",
+     "url": "https://www.scottishwater.co.uk/help-and-resources/faqs/water-faqs/water-supply-faqs",
+     "by": "Scottish Water"
+    },
+    "Northern Ireland": {
+     "label": "Water emergencies",
+     "url": "https://www.niwater.com/contact-us/emergencies",
+     "by": "NI Water"
+    }
+   },
+   {
+    "what": "Your local climate",
+    "England": {
+     "label": "Local Authority Climate Service",
+     "url": "https://climatedataportal.metoffice.gov.uk/pages/lacs",
+     "by": "Met Office. Open the Climate Explorer and choose your council"
+    },
+    "Wales": {
+     "label": "Local Authority Climate Service",
+     "url": "https://climatedataportal.metoffice.gov.uk/pages/lacs",
+     "by": "Met Office. Open the Climate Explorer and choose your council"
+    },
+    "Scotland": {
+     "label": "Local Authority Climate Service",
+     "url": "https://climatedataportal.metoffice.gov.uk/pages/lacs",
+     "by": "Met Office. Open the Climate Explorer and choose your council"
+    },
+    "Northern Ireland": {
+     "label": "Local Authority Climate Service",
+     "url": "https://climatedataportal.metoffice.gov.uk/pages/lacs",
+     "by": "Met Office. Open the Climate Explorer and choose your council"
+    }
+   }
+  ]
+ },
+ "whatifHeading": "What if...",
+ "whatifText": "The questions people really ask. Each one goes straight to its answer.",
+ "first": {
+  "heading": "Five things to do first",
+  "text": "These help with every hazard, and none of them costs anything.",
+  "items": [
+   {
+    "t": "Write the important phone numbers on paper, with 105 for power cuts (03457 643 643 in Northern Ireland).",
+    "s": "br-kit"
+   },
+   {
+    "t": "Learn how to turn off your gas, electricity and water.",
+    "s": "br-kit"
+   },
+   {
+    "t": "Agree with your family where you will meet and how you will get out.",
+    "s": "br-kit"
+   },
+   {
+    "t": "Swap numbers with your neighbours.",
+    "s": "br-kit"
+   },
+   {
+    "t": "See if you or someone you look after can join the free Priority Services Register. Northern Ireland has its own care registers.",
+    "s": "psr"
+   }
+  ]
+ },
+ "kit": {
+  "heading": "Build your home kit",
+  "text": "You probably own half of this already. Tell us who is at home and we will work out the list. Buy the rest a little at a time.",
+  "needs": {
+   "baby": "A baby",
+   "pet": "A pet",
+   "medicine": "Someone who takes regular medicine",
+   "power": "Someone who relies on powered medical equipment",
+   "car": "A car"
+  },
+  "items": [
+   {
+    "id": "water",
+    "t": "{litres} litres of bottled drinking water",
+    "s": "br-kit"
+   },
+   {
+    "id": "food",
+    "t": "Food for {days} that needs no fridge and no cooking, and that you like",
+    "s": "br-kit"
+   },
+   {
+    "id": "torch",
+    "t": "A torch and spare batteries",
+    "s": "br-kit"
+   },
+   {
+    "id": "warm",
+    "t": "Blankets or sleeping bags, and warm clothes",
+    "s": "br-kit"
+   },
+   {
+    "id": "radio",
+    "t": "A battery or wind-up FM radio, with your local stations written down",
+    "s": "br-kit"
+   },
+   {
+    "id": "bank",
+    "t": "A power bank, kept charged",
+    "s": "br-kit"
+   },
+   {
+    "id": "cash",
+    "t": "Some cash, in coins and notes",
+    "s": "br-kit"
+   },
+   {
+    "id": "papers",
+    "t": "Copies of key documents, and phone numbers on paper",
+    "s": "br-kit"
+   },
+   {
+    "id": "aid",
+    "t": "A first aid kit",
+    "s": "br-kit"
+   },
+   {
+    "id": "wash",
+    "t": "Hand sanitiser, wet wipes and bathroom basics",
+    "s": "br-kit"
+   },
+   {
+    "id": "formula",
+    "t": "Ready-to-feed formula if your baby needs it, plus nappies and wipes",
+    "s": "br-kit",
+    "need": "baby"
+   },
+   {
+    "id": "petfood",
+    "t": "Pet food, and extra water for your pet",
+    "s": "br-kit",
+    "need": "pet"
+   },
+   {
+    "id": "meds",
+    "t": "Enough essential medicine, and a list of names and doses. Ask for prescriptions in good time",
+    "s": "br-kit",
+    "need": "medicine"
+   },
+   {
+    "id": "plan",
+    "t": "A plan made with your care team for when the power is off, and a place on the Priority Services Register",
+    "s": "br-power",
+    "need": "power"
+   },
+   {
+    "id": "car",
+    "t": "For the car: a phone charger, torch, warm clothes, high-visibility jacket, jump leads, food, a drink and a snow shovel",
+    "s": "br-kit",
+    "need": "car"
+   }
+  ],
+  "note": "The list follows the UK government's Be Ready advice: three days of supplies, with 3 litres of drinking water a day for each person. You would need more water for cooking and washing. Your ticks are saved only in this browser.",
+  "s": "br-kit"
+ },
+ "nationsHeading": "Official advice where you live",
+ "nations": [
+  {
+   "nation": "UK and England",
+   "label": "Be Ready",
+   "url": "https://beready.campaign.gov.uk/"
+  },
+  {
+   "nation": "Scotland",
+   "label": "Ready Scotland",
+   "url": "https://ready.campaign.gov.scot/"
+  },
+  {
+   "nation": "Wales",
+   "label": "GOV.WALES, how to prepare for emergencies",
+   "url": "https://www.gov.wales/how-prepare-emergencies"
+  },
+  {
+   "nation": "Northern Ireland",
+   "label": "nidirect, be ready for emergencies",
+   "url": "https://www.nidirect.gov.uk/campaigns/be-ready-emergencies"
+  }
+ ],
+ "howHeading": "How we made this",
+ "howHtml": "<p>Every step comes from an official page that we opened and read: the government, the NHS, regulators, the Met Office and the fire services. We put it in plain words and link to the original. Where the nations differ, we say so. Where we could not find official advice, we say that too.</p><p>We sell nothing here and recommend no brands. This is general information and not a substitute for the emergency services or your doctor. If you spot a mistake, <a href=\"/corrections\">tell us</a>.</p>",
+ "foot": "This page is general information. In an emergency, follow the emergency services.",
+ "checked": "2027-01-01",
+ "stale": {
+  "heading": "This advice is due a check",
+  "text": "We compare every step with its official page at least every six months. This page is overdue, so we have hidden our steps. Please use the official pages below."
+ },
+ "sources": {
+  "br-kit": {
+   "label": "UK government, Be Ready",
+   "url": "https://beready.campaign.gov.uk/be-ready-for-emergencies/"
+  },
+  "br-flood": {
+   "label": "UK government, Be Ready: flooding",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/flooding/"
+  },
+  "br-storm": {
+   "label": "UK government, Be Ready: storms",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/storms/"
+  },
+  "br-power": {
+   "label": "UK government, Be Ready: power cuts",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
+  },
+  "br-cold": {
+   "label": "UK government, Be Ready: cold weather",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/cold-weather-snow-ice/"
+  },
+  "br-heat": {
+   "label": "UK government, Be Ready: hot weather",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/hot-weather-and-heatwaves/"
+  },
+  "br-drought": {
+   "label": "UK government, Be Ready: droughts",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/droughts/"
+  },
+  "br-water": {
+   "label": "UK government, Be Ready: water supply",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/water-supply-interruptions-or-outages/"
+  },
+  "br-fire": {
+   "label": "UK government, Be Ready: wildfires",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/wildfires/"
+  },
+  "br-phone": {
+   "label": "UK government, Be Ready: phone and broadband",
+   "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/phone-broadband-outages/"
+  },
+  "risk": {
+   "label": "GOV.UK, check long-term flood risk",
+   "url": "https://www.gov.uk/check-long-term-flood-risk"
+  },
+  "warn": {
+   "label": "GOV.UK, get flood warnings",
+   "url": "https://www.gov.uk/get-flood-warnings"
+  },
+  "flood-prep": {
+   "label": "GOV.UK, prepare for flooding",
+   "url": "https://www.gov.uk/prepare-for-flooding"
+  },
+  "flood-home": {
+   "label": "GOV.UK, protect your property",
+   "url": "https://www.gov.uk/prepare-for-flooding/protect-your-property"
+  },
+  "flood-ins": {
+   "label": "GOV.UK, flood insurance",
+   "url": "https://www.gov.uk/prepare-for-flooding/get-insurance"
+  },
+  "flood-now": {
+   "label": "GOV.UK, help during a flood",
+   "url": "https://www.gov.uk/help-during-flood"
+  },
+  "flood-after": {
+   "label": "GOV.UK, after a flood",
+   "url": "https://www.gov.uk/after-flood"
+  },
+  "flood-health": {
+   "label": "UKHSA, flooding and health",
+   "url": "https://www.gov.uk/government/publications/flooding-and-health-public-advice/flooding-and-health-advice-for-the-public"
+  },
+  "flood-levels": {
+   "label": "GOV.UK, what flood alerts and warnings mean",
+   "url": "https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do"
+  },
+  "scot-flood": {
+   "label": "Ready Scotland, flooding",
+   "url": "https://ready.campaign.gov.scot/flooding"
+  },
+  "scot-storm": {
+   "label": "Ready Scotland, storms and wind",
+   "url": "https://ready.campaign.gov.scot/storms-wind"
+  },
+  "scot-cold": {
+   "label": "Ready Scotland, cold, snow and ice",
+   "url": "https://ready.campaign.gov.scot/cold-snow-ice"
+  },
+  "nrw-flood": {
+   "label": "Natural Resources Wales, what to do in a flood",
+   "url": "https://naturalresources.wales/flooding/what-to-do-in-a-flood/?lang=en"
+  },
+  "essex": {
+   "label": "Essex County Fire and Rescue Service, flood water",
+   "url": "https://www.essex-fire.gov.uk/staying-safe-in-flood-water"
+  },
+  "mo-home": {
+   "label": "Met Office, protect your home from winter weather",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/protecting-your-property-from-winter-weather"
+  },
+  "mo-wind": {
+   "label": "Met Office, stay safe in strong wind",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/stay-safe-in-strong-wind"
+  },
+  "mo-pipes": {
+   "label": "Met Office, frozen or burst pipes",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/frozen-or-burst-pipes"
+  },
+  "mo-paths": {
+   "label": "Met Office, clearing paths and driveways",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/clearing-paths-and-driveways"
+  },
+  "mo-drive": {
+   "label": "Met Office, driving in severe weather",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/travel/driving-in-severe-weather"
+  },
+  "mo-cut": {
+   "label": "Met Office, what to do in a power cut",
+   "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/what-to-do-in-a-power-cut"
+  },
+  "psr": {
+   "label": "Priority Services Register",
+   "url": "https://www.thepsr.co.uk/"
+  },
+  "food": {
+   "label": "Food Standards Agency, food safety in a power cut",
+   "url": "https://www.gov.uk/government/publications/food-safety-in-a-power-cut-advice-for-consumers/food-safety-in-a-power-cut-advice-for-consumers"
+  },
+  "ofgem": {
+   "label": "Ofgem, payments for power cuts",
+   "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut"
+  },
+  "nie": {
+   "label": "NIE Networks, power cut advice",
+   "url": "https://www.nienetworks.co.uk/power-cuts/advice"
+  },
+  "nie-claim": {
+   "label": "NIE Networks, customer standards",
+   "url": "https://www.nienetworks.co.uk/help-advice/claims-complaints/customer-standards"
+  },
+  "nhs-co": {
+   "label": "NHS, carbon monoxide poisoning",
+   "url": "https://www.nhs.uk/conditions/carbon-monoxide-poisoning/"
+  },
+  "nhs-cold": {
+   "label": "NHS, hypothermia",
+   "url": "https://www.nhs.uk/conditions/hypothermia/"
+  },
+  "warm": {
+   "label": "UKHSA, keeping warm and well",
+   "url": "https://www.gov.uk/government/publications/keeping-warm-and-well-staying-safe-in-cold-weather/top-tips-for-keeping-warm-and-well-this-winter"
+  },
+  "hot": {
+   "label": "UKHSA, staying safe in hot weather",
+   "url": "https://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-staying-safe-in-hot-weather"
+  },
+  "hot-home": {
+   "label": "UKHSA, keep cool at home checklist",
+   "url": "https://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-keep-cool-at-home-checklist"
+  },
+  "nhs-heat": {
+   "label": "NHS, heat exhaustion and heatstroke",
+   "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+  },
+  "nhs-cope": {
+   "label": "NHS, how to cope in hot weather",
+   "url": "https://www.nhs.uk/live-well/seasonal-health/heatwave-how-to-cope-in-hot-weather/"
+  },
+  "rlss": {
+   "label": "Royal Life Saving Society UK, cold water shock",
+   "url": "https://www.rlss.org.uk/cold-water-shock"
+  },
+  "dry": {
+   "label": "UKHSA, drought advice for the public",
+   "url": "https://www.gov.uk/guidance/public-health-impact-of-drought-advice-for-the-public"
+  },
+  "dwi": {
+   "label": "Drinking Water Inspectorate, boil water notices",
+   "url": "https://www.dwi.gov.uk/receiving-a-boil-water-notice/"
+  },
+  "ccw": {
+   "label": "Consumer Council for Water, guaranteed standards",
+   "url": "https://www.ccw.org.uk/faq/what-standards-are-guaranteed-by-water-and-sewerage-companies/"
+  },
+  "sw": {
+   "label": "Scottish Water, supply questions",
+   "url": "https://www.scottishwater.co.uk/help-and-resources/faqs/water-faqs/water-supply-faqs"
+  },
+  "smoke": {
+   "label": "UKHSA, wildfires and smoke",
+   "url": "https://ukhsa.blog.gov.uk/2026/07/14/why-severe-wildfires-are-becoming-more-frequent-in-the-uk-and-how-to-cope-with-the-health-risks/"
+  },
+  "nfcc": {
+   "label": "National Fire Chiefs Council, wildfire prevention",
+   "url": "https://nfcc.org.uk/our-services/campaigns/wildfire-aware/wildfire-prevention-advice/"
+  },
+  "nfcc-home": {
+   "label": "National Fire Chiefs Council, protect your home",
+   "url": "https://nfcc.org.uk/our-services/campaigns/wildfire-aware/prepare-and-protect-against-wildfires/"
+  },
+  "sfrs-home": {
+   "label": "Scottish Fire and Rescue Service, protect your home",
+   "url": "https://www.firescotland.gov.uk/outdoors/wildfires/protecting-your-home-from-wildfire/"
+  },
+  "sfrs": {
+   "label": "Scottish Fire and Rescue Service, report a wildfire",
+   "url": "https://www.firescotland.gov.uk/outdoors/wildfires/how-to-report-wildfires/"
+  },
+  "alerts": {
+   "label": "GOV.UK, emergency alerts",
+   "url": "https://www.gov.uk/alerts"
+  },
+  "ofcom-storm": {
+   "label": "Ofcom, stay connected in severe weather",
+   "url": "https://www.ofcom.org.uk/phones-and-broadband/vulnerable-customers/stay-connected-in-severe-weather"
+  },
+  "ofcom-line": {
+   "label": "Ofcom, the move to digital landlines",
+   "url": "https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls"
+  },
+  "relay": {
+   "label": "Relay UK, contacting 999",
+   "url": "https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html"
+  }
+ },
+ "hazards": [
+  {
+   "slug": "flooding",
+   "name": "Flooding",
+   "short": "Rivers, the sea and heavy rain",
+   "title": "How to get ready for flooding",
+   "description": "What to do before, during and after a flood in the UK, with the official advice and numbers for each nation.",
+   "intro": "Flood water can arrive from a river, the sea, or from rain with nowhere to go. A few jobs done on a dry day save a lot of trouble later.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Anyone in immediate danger"
+    },
+    {
+     "n": "0345 988 1188",
+     "who": "Floodline, 24 hours: England, Scotland and Wales"
+    },
+    {
+     "n": "0300 2000 100",
+     "who": "Flooding Incident Line: Northern Ireland"
+    }
+   ],
+   "number": {
+    "value": "6.3 million",
+    "text": "homes and businesses in England are in areas at risk of flooding from rivers, the sea, surface water or groundwater.",
+    "kind": "modelled",
+    "source": "UK government, Be Ready",
+    "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/flooding/"
+   },
+   "beforeLine": "Most of these are free. Start with the first two.",
+   "before": [
+    {
+     "t": "Check your long-term flood risk. The page links to the checkers for Scotland, Wales and Northern Ireland.",
+     "free": true,
+     "s": "risk"
+    },
+    {
+     "t": "Sign up for free flood warnings by phone, text or email.",
+     "free": true,
+     "s": "warn"
+    },
+    {
+     "t": "Write a flood plan for the people you live with.",
+     "free": true,
+     "s": "br-flood"
+    },
+    {
+     "t": "Find out how to turn off your gas, electricity and water.",
+     "free": true,
+     "s": "br-flood"
+    },
+    {
+     "t": "Ask for flood warnings to go to a friend or relative who would need help.",
+     "free": true,
+     "s": "flood-prep"
+    },
+    {
+     "t": "Pack a grab bag: medicines, documents, a torch, water and warm waterproof clothes.",
+     "free": false,
+     "s": "br-flood"
+    },
+    {
+     "t": "Keep key papers in sealed waterproof bags.",
+     "free": false,
+     "s": "br-flood"
+    },
+    {
+     "t": "Check that your home and contents insurance covers flooding.",
+     "free": false,
+     "s": "scot-flood"
+    },
+    {
+     "t": "If you are at risk, look at flood doors, self-closing air bricks, non-return valves and higher sockets.",
+     "free": false,
+     "s": "flood-home"
+    }
+   ],
+   "duringLine": "People first, then things. Leave at once if the emergency services or your council tell you to.",
+   "during": [
+    {
+     "t": "Move people and pets upstairs or to higher ground.",
+     "free": true,
+     "s": "flood-now"
+    },
+    {
+     "t": "No upstairs? Find another safe place. You may need to leave.",
+     "free": true,
+     "s": "nrw-flood"
+    },
+    {
+     "t": "Turn off gas, electricity and water, but only if it is safe.",
+     "free": true,
+     "s": "flood-now"
+    },
+    {
+     "t": "Fit any flood barriers or air brick covers you have.",
+     "free": true,
+     "s": "flood-now"
+    },
+    {
+     "t": "Move your car and valuables only if you can do it safely.",
+     "free": true,
+     "s": "flood-now"
+    },
+    {
+     "t": "Call 999 if you or anyone else is in immediate danger.",
+     "free": true,
+     "s": "flood-now"
+    }
+   ],
+   "afterLine": "Take it slowly. Flood water can be dirty, and it can hide damage.",
+   "after": [
+    {
+     "t": "Go back only when the emergency services say it is safe.",
+     "free": true,
+     "s": "flood-after"
+    },
+    {
+     "t": "Photograph the damage and mark the water line before you clear up.",
+     "free": true,
+     "s": "flood-after"
+    },
+    {
+     "t": "Ring your insurer before you throw anything away or start repairs.",
+     "free": true,
+     "s": "flood-after"
+    },
+    {
+     "t": "Have gas, electricity and water checked by a professional before you turn them back on.",
+     "free": false,
+     "s": "flood-after"
+    },
+    {
+     "t": "Clean up in waterproof gloves and rubber boots, and wash your hands afterwards.",
+     "free": false,
+     "s": "flood-health"
+    },
+    {
+     "t": "Throw away food that has touched flood water.",
+     "free": true,
+     "s": "flood-after"
+    },
+    {
+     "t": "Being flooded is upsetting. If the distress does not ease, see your GP or call NHS 111.",
+     "free": true,
+     "s": "flood-health"
+    }
+   ],
+   "never": [
+    {
+     "t": "Drive into flood water. It is the main cause of death during flooding.",
+     "s": "br-flood"
+    },
+    {
+     "t": "Walk, swim or cycle through flood water.",
+     "s": "flood-now"
+    },
+    {
+     "t": "Touch an electrical switch while standing in water.",
+     "s": "flood-now"
+    },
+    {
+     "t": "Run a petrol or diesel generator indoors.",
+     "s": "flood-health"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if my car is caught in flood water?",
+     "a": "Call 999, undo seatbelts and free any children. If the water is low, open the windows and stay in. If it is high or coming in, climb out through a window, sunroof or door and onto the roof. This is fire service advice. We did not find it on a national government page.",
+     "s": [
+      "essex"
+     ]
+    },
+    {
+     "q": "What if I rent my home?",
+     "a": "Your landlord is responsible for repairing flood damage to the building. Their insurance may not cover your belongings, so think about contents insurance of your own. If you cannot live there, ask your council about emergency accommodation.",
+     "s": [
+      "flood-after",
+      "flood-ins"
+     ]
+    },
+    {
+     "q": "What if I get no warning?",
+     "a": "England's flood warning service cannot warn you about flash flooding from heavy rain. Watch the Met Office warnings too. If you are caught in a flash flood, move to higher ground or an upper floor if it is safe.",
+     "s": [
+      "warn",
+      "flood-levels"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "Yes. In England, 972,800 properties are at high risk from surface water today. The Environment Agency estimates 1.68 million by the middle of this century. High risk means more than a 3.3% chance in any one year.",
+    "source": "Environment Agency, national flood risk assessment, 2024",
+    "url": "https://www.gov.uk/government/publications/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024/national-assessment-of-flood-and-coastal-erosion-risk-in-england-2024"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "GOV.UK, help during a flood",
+     "url": "https://www.gov.uk/help-during-flood"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Ready Scotland, flooding",
+     "url": "https://ready.campaign.gov.scot/flooding"
+    },
+    {
+     "nation": "Wales",
+     "label": "Natural Resources Wales, preparing for a flood",
+     "url": "https://naturalresources.wales/flooding/preparing-for-a-flood/?lang=en"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "nidirect, what to do if a flood happens",
+     "url": "https://www.nidirect.gov.uk/articles/what-do-if-flood-happens"
+    }
+   ],
+   "tools": [
+    {
+     "label": "What flood alerts and warnings mean",
+     "url": "https://www.gov.uk/guidance/flood-alerts-and-warnings-what-they-are-and-what-to-do",
+     "what": "The three levels used in England, and what to do at each"
+    },
+    {
+     "label": "Flood insurance and Flood Re",
+     "url": "https://www.gov.uk/prepare-for-flooding/get-insurance",
+     "what": "Help with cover for homes at risk, and up to £10,000 to build back stronger with insurers that take part"
+    },
+    {
+     "label": "National Flood Forum",
+     "url": "https://nationalfloodforum.org.uk/",
+     "what": "A charity that helps people at risk of flooding. Helpline 01299 403 055"
+    },
+    {
+     "label": "Scottish Flood Forum",
+     "url": "https://scottishfloodforum.org/",
+     "what": "Help for people and communities in Scotland"
+    }
+   ],
+   "ours": [],
+   "related": [
+    "storms",
+    "power-cuts",
+    "water-shortage"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "storms",
+   "name": "Storms and high wind",
+   "short": "Gales, falling trees and damage",
+   "title": "How to get ready for a storm",
+   "description": "What to do before, during and after a UK storm, with the official advice and numbers for each nation.",
+   "intro": "Much of the danger in a storm comes from things that fall or blow about. An hour of tidying up before the wind arrives does a lot.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Danger to life. At the coast, ask for the Coastguard"
+    },
+    {
+     "n": "105",
+     "who": "Power cut in England, Scotland or Wales. Free, any time"
+    },
+    {
+     "n": "03457 643 643",
+     "who": "Power cut in Northern Ireland (NIE Networks)"
+    }
+   ],
+   "number": {
+    "value": "Nearly 1 million",
+    "text": "homes in Britain lost power in Storm Arwen, in November 2021.",
+    "kind": "reported",
+    "source": "Ofgem, 2022",
+    "url": "https://www.ofgem.gov.uk/press-release/ofgem-publishes-full-report-following-six-month-review-networks-response-storm-arwen"
+   },
+   "beforeLine": "Check the forecast first. There is often a day or more of warning.",
+   "before": [
+    {
+     "t": "Set up Met Office weather warnings for your area.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Tie down or bring in bins, trampolines, ladders and garden furniture.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Shut and fasten doors, windows, garage doors and the loft hatch.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Park in a garage, or away from buildings, trees, walls and fences.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Charge phones, power banks and the batteries for any medical equipment.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "If a tall chimney is in poor condition, move beds from underneath it.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Ask neighbours who may need help whether they have food and medicine.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Before winter, check for loose tiles, slates and dead branches.",
+     "free": false,
+     "s": "mo-home"
+    }
+   ],
+   "duringLine": "The safest place is indoors.",
+   "during": [
+    {
+     "t": "Stay in unless you really have to go out.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "If you are out, keep away from buildings, walls, fences and trees.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Use doors on the sheltered side of the house and close them behind you.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Put off your journey. If you must drive, slow down on bridges and high open roads.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "At the coast, stay well back from breaking waves and cliff edges.",
+     "free": true,
+     "s": "mo-wind"
+    },
+    {
+     "t": "In a thunderstorm, avoid using landline phones, taps and sinks.",
+     "free": true,
+     "s": "scot-storm"
+    }
+   ],
+   "afterLine": "The wind drops before the danger does.",
+   "after": [
+    {
+     "t": "Treat every fallen or hanging cable as live. Do not touch it.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Keep clear of walls, buildings and trees that the storm may have weakened.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Check on neighbours and relatives, and help them arrange repairs.",
+     "free": true,
+     "s": "br-storm"
+    },
+    {
+     "t": "Report a power cut on 105, or to NIE Networks in Northern Ireland.",
+     "free": true,
+     "s": "scot-storm"
+    }
+   ],
+   "never": [
+    {
+     "t": "Go near a power line that has come down. Electricity can jump gaps with no warning.",
+     "s": "br-storm"
+    },
+    {
+     "t": "Go outside to repair damage while the storm is still blowing.",
+     "s": "br-storm"
+    },
+    {
+     "t": "Shelter beside walls or trees, or close to the shore.",
+     "s": "scot-storm"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if I have to drive?",
+     "a": "Use main roads, slow down and hold the wheel firmly. Leave more room for lorries, buses, motorcyclists and cyclists. Take extra care on bridges and open roads, especially if you are towing. Take warm clothes, food, a drink, a torch and a charged phone.",
+     "s": [
+      "mo-wind"
+     ]
+    },
+    {
+     "q": "What if a power line is down near my house?",
+     "a": "Keep well away, because electricity can jump gaps. Do not go near trees tangled in the wires either. Report it on 105 in England, Scotland and Wales, or to NIE Networks on 03457 643 643 in Northern Ireland.",
+     "s": [
+      "br-storm",
+      "nie"
+     ]
+    },
+    {
+     "q": "What if someone has asthma and thunder is forecast?",
+     "a": "Thunderstorms have been linked to more people needing help with their breathing. Know the risk, and read the thunderstorm asthma information linked from the Be Ready page.",
+     "s": [
+      "br-storm"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "For wind, there is no clear sign of it. The Met Office says there are \"no compelling trends in storminess\" in maximum gust speeds over the last four decades. Rain is the bigger concern, because warmer air can carry more water, and higher seas give storm surges a higher start.",
+    "source": "Met Office, UK extreme events: wind storms",
+    "url": "https://www.metoffice.gov.uk/research/climate/understanding-climate/uk-extreme-events_wind-storms"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "Be Ready, storms",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/storms/"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Ready Scotland, storms and wind",
+     "url": "https://ready.campaign.gov.scot/storms-wind"
+    },
+    {
+     "nation": "Wales. We found no separate Welsh page",
+     "label": "Be Ready, storms",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/storms/"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "nidirect, severe weather",
+     "url": "https://www.nidirect.gov.uk/articles/severe-weather-storms-flooding-and-drought"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Met Office: stay safe in a storm",
+     "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/stay-safe-in-a-storm",
+     "what": "Before, during and after"
+    },
+    {
+     "label": "Met Office: stay safe in strong wind",
+     "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/stay-safe-in-strong-wind",
+     "what": "Your home, driving and the coast"
+    },
+    {
+     "label": "Priority Services Register",
+     "url": "https://www.thepsr.co.uk/",
+     "what": "Free extra help in an emergency, if you qualify. Covers England, Scotland and Wales"
+    }
+   ],
+   "ours": [
+    "storm-arwen"
+   ],
+   "related": [
+    "power-cuts",
+    "flooding",
+    "no-signal"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "power-cuts",
+   "name": "Power cuts",
+   "short": "From an hour to several days",
+   "title": "How to get ready for a power cut",
+   "description": "What to do before, during and after a power cut in the UK, from food and heating to who pays you afterwards.",
+   "intro": "Most power cuts are short. A few last for days. Heating, phones, the internet and sometimes the water can stop with the lights.",
+   "calls": [
+    {
+     "n": "105",
+     "who": "Power cut in England, Scotland or Wales. Free, any time"
+    },
+    {
+     "n": "03457 643 643",
+     "who": "Power cut in Northern Ireland (NIE Networks)"
+    },
+    {
+     "n": "999",
+     "who": "Danger to life. 112 works too"
+    }
+   ],
+   "number": {
+    "value": "Nearly 4,000",
+    "text": "homes were without power for more than a week after Storm Arwen in 2021.",
+    "kind": "reported",
+    "source": "Ofgem, 2022",
+    "url": "https://www.ofgem.gov.uk/press-release/ofgem-publishes-full-report-following-six-month-review-networks-response-storm-arwen"
+   },
+   "beforeLine": "Write the number down on paper. Your phone may not be much use.",
+   "before": [
+    {
+     "t": "Write down 105, or 03457 643 643 in Northern Ireland.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "See if you qualify for the free Priority Services Register. Northern Ireland has its own care registers.",
+     "free": true,
+     "s": "psr"
+    },
+    {
+     "t": "Ask your phone company whether your landline or care alarm works in a power cut.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "If you rely on powered medical equipment, make a plan with your care team.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "Keep a battery or wind-up torch. Torches are safer than candles.",
+     "free": false,
+     "s": "br-power"
+    },
+    {
+     "t": "Keep a battery or wind-up radio, and note your local frequencies.",
+     "free": false,
+     "s": "br-power"
+    },
+    {
+     "t": "Store three days of water and food you can eat without cooking.",
+     "free": false,
+     "s": "br-power"
+    },
+    {
+     "t": "Keep some cash in case cards and cash machines stop working.",
+     "free": false,
+     "s": "br-kit"
+    }
+   ],
+   "duringLine": "First, see whether it is just you.",
+   "during": [
+    {
+     "t": "Look to see if your neighbours are off too, and check your trip switches.",
+     "free": true,
+     "s": "mo-cut"
+    },
+    {
+     "t": "Report it online or by calling 105. It is free.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "Keep the fridge and freezer doors shut.",
+     "free": true,
+     "s": "food"
+    },
+    {
+     "t": "Switch off irons, ovens, heaters and fryers, and unplug TVs and computers.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "Stay warm with layers and blankets, and shut the doors of rooms you are not using.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "Check on your neighbours.",
+     "free": true,
+     "s": "br-power"
+    },
+    {
+     "t": "In an emergency, try 999 or 112 on a mobile. It can use any network that is still working.",
+     "free": true,
+     "s": "br-power"
+    }
+   ],
+   "afterLine": "Check your food, then check whether you are owed money.",
+   "after": [
+    {
+     "t": "If the fridge has reached 8°C or more, eat the chilled food within four hours or throw it away.",
+     "free": false,
+     "s": "food"
+    },
+    {
+     "t": "Eat chilled food first, then thawed food that needs no cooking, then food from the cupboard.",
+     "free": true,
+     "s": "food"
+    },
+    {
+     "t": "In Britain, payments for long cuts are usually automatic. Contact your network if nothing has come after a few months.",
+     "free": true,
+     "s": "ofgem"
+    },
+    {
+     "t": "In Northern Ireland you must claim, and within one month.",
+     "free": true,
+     "s": "nie-claim"
+    },
+    {
+     "t": "Restock what you used. Check dates and batteries every six months.",
+     "free": false,
+     "s": "br-kit"
+    }
+   ],
+   "never": [
+    {
+     "t": "Use a barbecue or camping stove indoors or in a tent. The fumes can kill.",
+     "s": "nhs-co"
+    },
+    {
+     "t": "Run a generator indoors.",
+     "s": "flood-health"
+    },
+    {
+     "t": "Leave a car or any other engine running in a closed space.",
+     "s": "nhs-co"
+    },
+    {
+     "t": "Touch damaged electrical equipment or power lines.",
+     "s": "nie"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if I use medical equipment that needs power?",
+     "a": "Plan now with your care team: what to do, and who to ring. Join the Priority Services Register, which can offer extra help such as battery packs, though it varies by company. If someone's life is in danger, call 999 or 112.",
+     "s": [
+      "br-power",
+      "ofgem"
+     ]
+    },
+    {
+     "q": "What if the food has been off for hours?",
+     "a": "Under four hours is unlikely to matter. With the door shut, a full freezer stays cold for about 48 hours and a half-full one for about 24. These are estimates. If the fridge reaches 8°C, throw away high-risk chilled food not eaten within four hours. This advice covers England, Wales and Northern Ireland.",
+     "s": [
+      "food"
+     ]
+    },
+    {
+     "q": "What if I have a baby on formula?",
+     "a": "Powdered formula needs freshly boiled water. If you cannot boil water, ready-to-feed formula is the safest choice. Bottled water is not usually recommended for making up feeds. The Be Ready page explains the exceptions.",
+     "s": [
+      "br-power"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "What is clearly changing is how much we depend on electricity. The government's own review after Storm Arwen said growing dependence will make storms, \"even those that are less severe, increasingly impactful\".",
+    "source": "Energy Emergencies Executive Committee, Storm Arwen review, 2022",
+    "url": "https://www.gov.uk/government/publications/storm-arwen-electricity-distribution-disruption-review"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "Be Ready, power cuts",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Ready Scotland, storms and losing power",
+     "url": "https://ready.campaign.gov.scot/storms-wind"
+    },
+    {
+     "nation": "Wales. We found no separate Welsh page",
+     "label": "Be Ready, power cuts",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/power-cuts/"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "NIE Networks, power cut advice",
+     "url": "https://www.nienetworks.co.uk/power-cuts/advice"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Find your network company",
+     "url": "https://www.powercut105.com/",
+     "what": "Enter a postcode to see who runs your local lines. Britain only"
+    },
+    {
+     "label": "What you could be paid",
+     "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/check-if-you-can-get-payment-power-cut",
+     "what": "The rules and amounts for long power cuts in Britain"
+    },
+    {
+     "label": "Priority Services Register",
+     "url": "https://www.thepsr.co.uk/",
+     "what": "Free extra help in an emergency, if you qualify. Covers England, Scotland and Wales"
+    },
+    {
+     "label": "Food safety in a power cut",
+     "url": "https://www.gov.uk/government/publications/food-safety-in-a-power-cut-advice-for-consumers/food-safety-in-a-power-cut-advice-for-consumers",
+     "what": "What to keep and what to throw away"
+    }
+   ],
+   "ours": [
+    "storm-arwen",
+    "water-needs-power",
+    "windless-freeze"
+   ],
+   "related": [
+    "no-signal",
+    "snow-and-cold",
+    "storms"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "extreme-heat",
+   "name": "Extreme heat",
+   "short": "Heatwaves and hot homes",
+   "title": "How to get ready for extreme heat",
+   "description": "How to keep yourself and your home cool in a UK heatwave, and the signs of heatstroke, from NHS and UKHSA advice.",
+   "intro": "Heat can harm people without ever looking like an emergency. Shade, water and a check on the neighbours go a long way.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Signs of heatstroke. It is an emergency"
+    },
+    {
+     "n": "111",
+     "who": "NHS advice if heat exhaustion is hard to treat: England, Scotland and Wales"
+    }
+   ],
+   "number": {
+    "value": "5,258",
+    "text": "heat-associated deaths are estimated in England in summer 2026. The figure is provisional.",
+    "kind": "modelled",
+    "source": "UK Health Security Agency, 2026",
+    "url": "https://www.gov.uk/government/publications/interim-heat-mortality-monitoring-report-england-may-and-june-2026/interim-heat-mortality-monitoring-report-england-summer-2026"
+   },
+   "beforeLine": "Do these in spring. Shade on the outside of a window works very well.",
+   "before": [
+    {
+     "t": "Work out whether your home overheats. Top-floor flats and big unshaded windows are warning signs.",
+     "free": true,
+     "s": "hot-home"
+    },
+    {
+     "t": "Learn the signs of heat exhaustion and heatstroke. They are below.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Check that your fridge, freezer and fan all work.",
+     "free": true,
+     "s": "hot-home"
+    },
+    {
+     "t": "Check your medicines can be stored the way the packet says.",
+     "free": true,
+     "s": "hot-home"
+    },
+    {
+     "t": "Help someone at higher risk to stock up on water and medicine.",
+     "free": true,
+     "s": "br-heat"
+    },
+    {
+     "t": "Fit blinds or curtains. Outside shutters or awnings are also very effective.",
+     "free": false,
+     "s": "hot-home"
+    },
+    {
+     "t": "If you drive, check tyres, fluids, battery and air conditioning, and carry water.",
+     "free": false,
+     "s": "br-heat"
+    }
+   ],
+   "duringLine": "Keep the sun out, drink, and check on people.",
+   "during": [
+    {
+     "t": "Close blinds and curtains on windows that face the sun.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Open windows when it feels cooler outside than in, if it is safe.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Drink plenty through the day, and limit alcohol.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Stay out of the sun between 11am and 3pm.",
+     "free": true,
+     "s": "nhs-heat"
+    },
+    {
+     "t": "Use a fan only when the air is below 35°C, and do not aim it at your body.",
+     "free": false,
+     "s": "hot"
+    },
+    {
+     "t": "Sleep in a cooler part of the home, and turn off lights and equipment you are not using.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Keep taking prescribed medicines unless a medical professional tells you not to.",
+     "free": true,
+     "s": "hot"
+    },
+    {
+     "t": "Check on older people, children and anyone with a long-term illness.",
+     "free": true,
+     "s": "nhs-heat"
+    }
+   ],
+   "afterLine": "There is little official advice for afterwards. These three are worth doing.",
+   "after": [
+    {
+     "t": "Keep checking on people who feel unwell. Ask a pharmacist, a GP or NHS 111 for advice.",
+     "free": true,
+     "s": "br-heat"
+    },
+    {
+     "t": "If your home got too hot, ask your council, your letting agency or Citizens Advice what help there is.",
+     "free": true,
+     "s": "br-heat"
+    },
+    {
+     "t": "In England, a council can inspect a rented home for hazards to health.",
+     "free": true,
+     "s": "nhs-cope"
+    }
+   ],
+   "never": [
+    {
+     "t": "Leave babies, children, older people or pets in a parked car.",
+     "s": "hot"
+    },
+    {
+     "t": "Wait and see with heatstroke. Call 999.",
+     "s": "nhs-heat"
+    },
+    {
+     "t": "Go into the water after drinking alcohol.",
+     "s": "hot"
+    },
+    {
+     "t": "Go into the water to rescue someone unless you are trained. Call 999.",
+     "s": "rlss"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if someone has heat exhaustion?",
+     "a": "Move them somewhere cool and take off unnecessary clothing such as a jacket or socks. Get them to drink plenty of water, or a sports or rehydration drink. Cool their skin with a spray or sponge and fan them. Stay with them. They should feel better within 30 minutes. If you are struggling to treat it, use NHS 111.",
+     "s": [
+      "nhs-heat"
+     ]
+    },
+    {
+     "q": "What if they are hot, confused or no better after 30 minutes?",
+     "a": "That may be heatstroke, which is an emergency. Call 999. Other signs are a very high temperature, hot dry skin, a fast heartbeat, fast breathing, a seizure or passing out. While you wait, wrap them in a cool wet sheet, or fan and sponge them with cold water. If they pass out, put them in the recovery position and tell the ambulance service. Do not drive yourself to A&E.",
+     "s": [
+      "nhs-heat"
+     ]
+    },
+    {
+     "q": "What if my home stays hot all night?",
+     "a": "Sleep in the coolest room. Keep lights and unused equipment off. Open windows once it is cooler outside than in, if it is safe. A cool shower, or water on your skin, helps.",
+     "s": [
+      "hot",
+      "nhs-cope"
+     ]
+    },
+    {
+     "q": "What if my medicine has to stay cool?",
+     "a": "Follow the packet. Some medicines must be kept below 25°C or in the fridge. Keep taking prescribed medicines unless a medical professional says otherwise, and call NHS 111 if you are worried about your health.",
+     "s": [
+      "hot",
+      "hot-home"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "Yes. The Met Office says the chance of a 40°C day in the UK is now more than 20 times higher than it was in the 1960s. It reached 40.3°C in Lincolnshire in July 2022.",
+    "source": "Met Office, June 2025",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2025/met-office-report-details-rising-likelihood-of-uk-hot-days"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "UKHSA, staying safe in hot weather",
+     "url": "https://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-staying-safe-in-hot-weather"
+    },
+    {
+     "nation": "Scotland. We found no page on heat yet",
+     "label": "Ready Scotland",
+     "url": "https://ready.campaign.gov.scot/"
+    },
+    {
+     "nation": "Wales",
+     "label": "GOV.WALES, how to prepare for emergencies",
+     "url": "https://www.gov.wales/how-prepare-emergencies"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "nidirect, severe weather",
+     "url": "https://www.nidirect.gov.uk/articles/severe-weather-storms-flooding-and-drought"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Is your home likely to overheat?",
+     "url": "https://www.gov.uk/government/publications/beat-the-heat-resources-for-hot-weather/beat-the-heat-keep-cool-at-home-checklist",
+     "what": "A one-page checklist from UKHSA"
+    },
+    {
+     "label": "Heat exhaustion and heatstroke",
+     "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/",
+     "what": "Signs and first aid from the NHS"
+    },
+    {
+     "label": "Cold water shock",
+     "url": "https://www.rlss.org.uk/cold-water-shock",
+     "what": "Why a cool river can be dangerous on a hot day"
+    }
+   ],
+   "ours": [
+    "heatwave-2026"
+   ],
+   "related": [
+    "water-shortage",
+    "wildfire",
+    "power-cuts"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "snow-and-cold",
+   "name": "Snow, ice and cold",
+   "short": "Freezing homes, pipes and roads",
+   "title": "How to get ready for snow, ice and cold",
+   "description": "Keeping warm, protecting pipes and travelling safely in a UK cold spell, from NHS, UKHSA and Met Office advice.",
+   "intro": "Cold is hardest on older people and on anyone in a home that is difficult to heat. Most of the work is done in autumn.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Suspected hypothermia, or any danger to life"
+    },
+    {
+     "n": "111",
+     "who": "NHS advice: England, Scotland and Wales"
+    },
+    {
+     "n": "0800 111 999",
+     "who": "Gas emergency: England, Scotland and Wales"
+    },
+    {
+     "n": "0800 002 001",
+     "who": "Gas emergency: Northern Ireland"
+    }
+   ],
+   "number": {
+    "value": "2,200",
+    "text": "cold-associated deaths are estimated in England across five cold spells in winter 2025 to 2026.",
+    "kind": "modelled",
+    "source": "UK Health Security Agency, 2026",
+    "url": "https://www.gov.uk/government/statistics/cold-mortality-monitoring-report-england-winter-2025-to-2026/cold-mortality-monitoring-report-winter-2025-to-2026"
+   },
+   "beforeLine": "Autumn jobs. Know where your stop tap is before you need it.",
+   "before": [
+    {
+     "t": "Find your stop tap, and check every six months that it turns.",
+     "free": true,
+     "s": "mo-pipes"
+    },
+    {
+     "t": "See if you qualify for the free Priority Services Register.",
+     "free": true,
+     "s": "br-cold"
+    },
+    {
+     "t": "Have enough medicine and food in case you cannot get out.",
+     "free": false,
+     "s": "warm"
+    },
+    {
+     "t": "Get the vaccinations you are eligible for.",
+     "free": true,
+     "s": "br-cold"
+    },
+    {
+     "t": "Have heating and cooking appliances checked by a Gas Safe registered engineer.",
+     "free": false,
+     "s": "br-cold"
+    },
+    {
+     "t": "Fit a carbon monoxide alarm you can hear. Look for EN 50291 on the box.",
+     "free": false,
+     "s": "br-cold"
+    },
+    {
+     "t": "Lag pipes and water tanks, especially in the loft.",
+     "free": false,
+     "s": "mo-home"
+    },
+    {
+     "t": "Keep a torch, blankets, warm clothes, food, a drink and a shovel in the car.",
+     "free": false,
+     "s": "br-kit"
+    }
+   ],
+   "duringLine": "Warm the rooms you use, and keep moving.",
+   "during": [
+    {
+     "t": "Heat the rooms you use most to at least 18°C if you can.",
+     "free": false,
+     "s": "warm"
+    },
+    {
+     "t": "Wear several thin layers.",
+     "free": true,
+     "s": "warm"
+    },
+    {
+     "t": "Shut bedroom windows at night and keep draughts out.",
+     "free": true,
+     "s": "warm"
+    },
+    {
+     "t": "Try not to sit still for more than an hour.",
+     "free": true,
+     "s": "warm"
+    },
+    {
+     "t": "Keep in touch with older neighbours and relatives.",
+     "free": true,
+     "s": "warm"
+    },
+    {
+     "t": "Travel only if you need to, and check conditions first.",
+     "free": true,
+     "s": "mo-drive"
+    },
+    {
+     "t": "Wear shoes with a good grip if you go out.",
+     "free": true,
+     "s": "warm"
+    },
+    {
+     "t": "Clear paths early, and use salt or sand, not water.",
+     "free": false,
+     "s": "mo-paths"
+    }
+   ],
+   "afterLine": "Pipes often show their damage when the thaw comes.",
+   "after": [
+    {
+     "t": "If a pipe bursts, turn off the stop tap, switch off the boiler, then open the taps to drain it.",
+     "free": true,
+     "s": "mo-pipes"
+    },
+    {
+     "t": "Thaw a frozen pipe slowly, with hot water bottles or towels soaked in hot water.",
+     "free": true,
+     "s": "mo-pipes"
+    },
+    {
+     "t": "If water has leaked near your electrics, do not touch them. Switch off at the fuse box.",
+     "free": true,
+     "s": "mo-pipes"
+    },
+    {
+     "t": "Use an approved plumber. The Met Office points to WaterSafe.",
+     "free": false,
+     "s": "mo-pipes"
+    },
+    {
+     "t": "Watch for flooding as the snow melts.",
+     "free": true,
+     "s": "scot-cold"
+    }
+   ],
+   "never": [
+    {
+     "t": "Heat a room with a barbecue or camping stove. The fumes can kill.",
+     "s": "nhs-co"
+    },
+    {
+     "t": "Warm someone with hypothermia using a hot bath, hot water bottle or heat lamp.",
+     "s": "nhs-cold"
+    },
+    {
+     "t": "Walk on frozen water.",
+     "s": "scot-cold"
+    },
+    {
+     "t": "Thaw a pipe with a flame.",
+     "s": "mo-pipes"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if I cannot afford to heat the whole house?",
+     "a": "Heat the rooms you use most, such as the living room and bedroom, to at least 18°C. Wear layers, block draughts and keep moving. Ask your council what help there is, and check your benefits. Age UK's advice line is 0800 169 6565.",
+     "s": [
+      "warm"
+     ]
+    },
+    {
+     "q": "What if an older relative seems cold and confused?",
+     "a": "It may be hypothermia, which is an emergency. Call 999. While you wait, get them indoors, take off wet clothes and wrap them up, including the head. If they are fully awake, give them a warm drink without alcohol and some sugary food. Stay with them and keep them awake.",
+     "s": [
+      "nhs-cold"
+     ]
+    },
+    {
+     "q": "What if the boiler or a heater makes me feel ill?",
+     "a": "Carbon monoxide has no smell. A headache, dizziness or sickness that eases outdoors is a warning. Stop using the appliance and go outside. Call NHS 111, or 999 if anyone is finding it hard to breathe, is suddenly confused or has passed out. Do not go back in until you have been given advice. Gas emergency numbers are at the top of this page.",
+     "s": [
+      "nhs-co"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "Very cold days are becoming rarer. In 2023 the Met Office found that none of the UK's ten coldest days since 1960 had come after 2010. They have not gone away, and a mild run can leave us out of practice.",
+    "source": "Met Office, July 2023",
+    "url": "https://www.metoffice.gov.uk/blog/2023/how-have-daily-temperatures-shifted-in-the-uks-changing-climate"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "UKHSA, keeping warm and well",
+     "url": "https://www.gov.uk/government/publications/keeping-warm-and-well-staying-safe-in-cold-weather/top-tips-for-keeping-warm-and-well-this-winter"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Ready Scotland, cold, snow and ice",
+     "url": "https://ready.campaign.gov.scot/cold-snow-ice"
+    },
+    {
+     "nation": "Wales",
+     "label": "Public Health Wales, cold weather",
+     "url": "https://phw.nhs.wales/services-and-teams/environmental-public-health/cold-weather/"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "nidirect, severe weather",
+     "url": "https://www.nidirect.gov.uk/articles/severe-weather-storms-flooding-and-drought"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Keep warm, keep well",
+     "url": "https://www.nhs.uk/live-well/seasonal-health/keep-warm-keep-well/",
+     "what": "Who is most at risk, and vaccines, from the NHS"
+    },
+    {
+     "label": "Help with heating costs",
+     "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/keeping-your-home-warm-in-winter",
+     "what": "Warmth tips and the payments to ask about"
+    },
+    {
+     "label": "Frozen or burst pipes",
+     "url": "https://weather.metoffice.gov.uk/warnings-and-advice/seasonal-advice/your-home/frozen-or-burst-pipes",
+     "what": "Step by step"
+    },
+    {
+     "label": "Priority Services Register",
+     "url": "https://www.thepsr.co.uk/",
+     "what": "Free extra help in an emergency, if you qualify. Covers England, Scotland and Wales"
+    }
+   ],
+   "ours": [
+    "el-nino-winter",
+    "windless-freeze"
+   ],
+   "related": [
+    "power-cuts",
+    "flooding",
+    "no-signal"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "water-shortage",
+   "name": "Drought and losing water",
+   "short": "Dry taps and boil notices",
+   "title": "How to get ready for drought or losing your water",
+   "description": "What to do if your taps run dry, you get a boil water notice, or there is a drought in the UK.",
+   "intro": "Taps can run dry in a drought, but a burst pipe, a freeze or a power cut is a more everyday cause. The same few bottles cover them all.",
+   "calls": [
+    {
+     "n": "Your water company",
+     "who": "England and Wales: the number is on your bill"
+    },
+    {
+     "n": "0800 0778 778",
+     "who": "Scottish Water, 24 hours"
+    },
+    {
+     "n": "0345 744 0088",
+     "who": "NI Water, 24 hours"
+    },
+    {
+     "n": "999",
+     "who": "Immediate danger"
+    }
+   ],
+   "number": {
+    "value": "Over 27 million",
+    "text": "people in England had limits on their water use in one week of August 2026.",
+    "kind": "reported",
+    "source": "Environment Agency, 2026",
+    "url": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-7-to-13-august-2026"
+   },
+   "beforeLine": "Water is the one thing to store first.",
+   "before": [
+    {
+     "t": "Keep 3 litres of drinking water for each person for each day, for 3 days.",
+     "free": false,
+     "s": "br-water"
+    },
+    {
+     "t": "Join your water company's priority register if you qualify.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "Sign up for your water company's messages.",
+     "free": true,
+     "s": "dry"
+    },
+    {
+     "t": "If a medical device needs water, make a plan with your care team.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "If your baby is formula fed, keep some ready-to-feed formula.",
+     "free": false,
+     "s": "br-water"
+    },
+    {
+     "t": "No room for bottles? Keep water purification tablets, and follow the label.",
+     "free": false,
+     "s": "br-water"
+    },
+    {
+     "t": "Check toilets and appliances for leaks.",
+     "free": true,
+     "s": "br-drought"
+    },
+    {
+     "t": "Fit a water butt for plants and flushing. Do not drink from it.",
+     "free": false,
+     "s": "br-water"
+    }
+   ],
+   "duringLine": "Save water, but never by drinking less.",
+   "during": [
+    {
+     "t": "Keep drinking enough, and keep washing your hands.",
+     "free": true,
+     "s": "dry"
+    },
+    {
+     "t": "Follow any limits on hosepipes and other uses.",
+     "free": true,
+     "s": "dry"
+    },
+    {
+     "t": "Report low pressure, or a change in colour or taste, to your water company.",
+     "free": true,
+     "s": "dry"
+    },
+    {
+     "t": "If the taps are off, save stored water for drinking, washing hands and preparing food.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "Check your water company's website for where to collect water.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "See whether your neighbours are without water too.",
+     "free": true,
+     "s": "br-water"
+    }
+   ],
+   "afterLine": "The first water back can be cloudy.",
+   "after": [
+    {
+     "t": "Run the cold tap nearest your stop tap to clear it.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "After a boil notice, keep boiling until your company says it is safe.",
+     "free": true,
+     "s": "sw"
+    },
+    {
+     "t": "Call your water company if the problem does not clear.",
+     "free": true,
+     "s": "br-water"
+    },
+    {
+     "t": "In England and Wales, check whether you are owed a payment.",
+     "free": true,
+     "s": "ccw"
+    }
+   ],
+   "never": [
+    {
+     "t": "Drink water from a water butt.",
+     "s": "br-water"
+    },
+    {
+     "t": "Drink tap water without boiling it, or brush your teeth in it, when there is a boil notice.",
+     "s": "dwi"
+    },
+    {
+     "t": "Use the tap at all if you are told to stop using your water.",
+     "s": "dwi"
+    },
+    {
+     "t": "Dive or swim in rivers and lakes that drought has lowered without checking they are safe.",
+     "s": "br-drought"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if I get a boil water notice?",
+     "a": "Bring the water to a rolling boil and let it cool. Use it for drinking, brushing teeth, preparing food, making ice, cleaning baby feeding equipment and giving to pets. Keep it in a clean container in the fridge and throw it away after 24 hours. You can still shower, wash clothes and flush, but do not swallow any.",
+     "s": [
+      "dwi"
+     ]
+    },
+    {
+     "q": "What if the taps run dry and I have a baby?",
+     "a": "Ready-to-feed formula is the safest choice. Powder needs freshly boiled water. If you have to use still bottled water, boil it first, and check that the label shows less than 200mg of sodium and less than 250mg of sulphate a litre.",
+     "s": [
+      "br-water",
+      "dry"
+     ]
+    },
+    {
+     "q": "What if I cannot store or carry water?",
+     "a": "If you are on the priority register, your water company will arrange another supply. Contact them if nothing arrives. Soft drinks are also safe to drink.",
+     "s": [
+      "br-water"
+     ]
+    },
+    {
+     "q": "What if I have a private supply, such as a well?",
+     "a": "A boil notice will come from your council, not a water company. Find out now who to ask for help.",
+     "s": [
+      "dwi",
+      "dry"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "Yes, unless we adapt. The Climate Change Committee says water supply shortfalls could exceed 5 billion litres a day by 2050 without action.",
+    "source": "Climate Change Committee, May 2026",
+    "url": "https://theccc.org.uk/2026/05/20/british-way-of-life-under-threat-from-heat-flooding-drought"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "UKHSA, drought advice for the public",
+     "url": "https://www.gov.uk/guidance/public-health-impact-of-drought-advice-for-the-public"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Scottish Water, supply questions",
+     "url": "https://www.scottishwater.co.uk/help-and-resources/faqs/water-faqs/water-supply-faqs"
+    },
+    {
+     "nation": "Wales",
+     "label": "Dŵr Cymru Welsh Water, boil water notices",
+     "url": "https://www.dwrcymru.com/en/boil-water-notice"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "NI Water, emergencies",
+     "url": "https://www.niwater.com/contact-us/emergencies"
+    }
+   ],
+   "tools": [
+    {
+     "label": "What your water company owes you",
+     "url": "https://www.ccw.org.uk/faq/what-standards-are-guaranteed-by-water-and-sewerage-companies/",
+     "what": "Payments when the water is off. England and Wales"
+    },
+    {
+     "label": "What to do on a boil notice",
+     "url": "https://www.dwi.gov.uk/receiving-a-boil-water-notice/",
+     "what": "From the Drinking Water Inspectorate"
+    },
+    {
+     "label": "NI Water customer care register",
+     "url": "https://www.niwater.com/about-us/news/2025/how-to-join-ni-water-s-customer-care-register",
+     "what": "Extra help in Northern Ireland"
+    }
+   ],
+   "ours": [
+    "water-needs-power"
+   ],
+   "related": [
+    "extreme-heat",
+    "power-cuts",
+    "wildfire"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "wildfire",
+   "name": "Wildfire and smoke",
+   "short": "Grass, heath and forest fires",
+   "title": "How to get ready for wildfire and smoke",
+   "description": "How to protect your home from wildfire, what to do about smoke, and how not to start one, from UK fire service and UKHSA advice.",
+   "intro": "Wildfires in the UK burn grassland, moor, woodland and peat, and they can start and spread quickly. Smoke can reach people far from the flames.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Any wildfire. Ask for the fire service, and never assume someone else has called"
+    }
+   ],
+   "number": {
+    "value": "Nearly 1,000",
+    "text": "wildfire incidents were attended by fire services in England and Wales in 2025, passing the record set in 2022.",
+    "kind": "reported",
+    "source": "UK Health Security Agency, 2026",
+    "url": "https://ukhsa.blog.gov.uk/2026/07/14/why-severe-wildfires-are-becoming-more-frequent-in-the-uk-and-how-to-cope-with-the-health-risks/"
+   },
+   "beforeLine": "If you live near open land, tidy the strip next to the house first.",
+   "before": [
+    {
+     "t": "Clear dead leaves from gutters and the garden.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "Keep grass below about 7cm and take the cuttings away.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "Clear anything that burns from around the house. UK fire chiefs say at least 5 to 10 feet. Scotland's fire service says 10 metres.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "Store fuel, fertiliser and pesticides away from the house.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "Make your house number or name easy to see from the road.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "Know how to give your exact location, with what3words or OS Locate.",
+     "free": true,
+     "s": "nfcc-home"
+    },
+    {
+     "t": "If you have asthma, follow your action plan and keep your inhaler to hand.",
+     "free": true,
+     "s": "smoke"
+    }
+   ],
+   "duringLine": "Get away from the fire first, then call.",
+   "during": [
+    {
+     "t": "Move to a safe place and call 999.",
+     "free": true,
+     "s": "br-fire"
+    },
+    {
+     "t": "Say exactly where the fire is.",
+     "free": true,
+     "s": "br-fire"
+    },
+    {
+     "t": "If it is near your home, shut the doors and windows but do not lock them.",
+     "free": true,
+     "s": "sfrs"
+    },
+    {
+     "t": "Leave if the fire threatens your home or you are told to go.",
+     "free": true,
+     "s": "sfrs"
+    },
+    {
+     "t": "If there is smoke but no risk from the fire, stay in with doors and windows shut.",
+     "free": true,
+     "s": "smoke"
+    },
+    {
+     "t": "Turn off air conditioning that draws air in from outside.",
+     "free": true,
+     "s": "smoke"
+    },
+    {
+     "t": "Driving through smoke? Windows up, vents closed, and air conditioning set to recirculate.",
+     "free": true,
+     "s": "smoke"
+    }
+   ],
+   "afterLine": "Smoke can come back, so wait for the official word.",
+   "after": [
+    {
+     "t": "Air your home only when official advice says it is safe.",
+     "free": true,
+     "s": "smoke"
+    },
+    {
+     "t": "Get health advice if symptoms last or get worse.",
+     "free": true,
+     "s": "smoke"
+    },
+    {
+     "t": "Wash ash off cars and furniture. Do not sweep it into the air.",
+     "free": true,
+     "s": "smoke"
+    }
+   ],
+   "never": [
+    {
+     "t": "Try to put out a wildfire yourself.",
+     "s": "br-fire"
+    },
+    {
+     "t": "Go to look at a wildfire.",
+     "s": "br-fire"
+    },
+    {
+     "t": "Use a barbecue indoors, in an enclosed space or on a balcony.",
+     "s": "nfcc"
+    },
+    {
+     "t": "Light fires in the countryside, or drop cigarettes or glass there.",
+     "s": "br-fire"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if smoke drifts in but the fire is far away?",
+     "a": "If the fire is no risk to you, stay indoors with doors and windows shut. Turn off air conditioning that draws in outside air, and avoid hard exercise. Surgical-type face masks are not usually recommended, because they may not stop the pollution.",
+     "s": [
+      "smoke"
+     ]
+    },
+    {
+     "q": "What if smoke and a heatwave come together?",
+     "a": "Keep windows shut while the smoke is about. Close the curtains, use a fan to move the air inside, drink cool drinks and move to the coolest room. Open up only when it is safe.",
+     "s": [
+      "smoke"
+     ]
+    },
+    {
+     "q": "What if an emergency alert sounds while I am driving?",
+     "a": "Do not read it at the wheel. Find somewhere safe and legal to stop first. If you cannot stop and nobody else can read it, listen to live radio news. Alerts come by themselves to most modern phones. You do not need to sign up.",
+     "s": [
+      "alerts"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "Yes. The UK Health Security Agency says projections point to more of the hot, dry conditions that suit larger and more severe wildfires. Most wildfires are started by people, so most can be prevented.",
+    "source": "UK Health Security Agency, July 2026",
+    "url": "https://ukhsa.blog.gov.uk/2026/07/14/why-severe-wildfires-are-becoming-more-frequent-in-the-uk-and-how-to-cope-with-the-health-risks/"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "Be Ready, wildfires",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/wildfires/"
+    },
+    {
+     "nation": "Scotland",
+     "label": "Scottish Fire and Rescue Service, wildfires",
+     "url": "https://www.firescotland.gov.uk/outdoors/wildfires/"
+    },
+    {
+     "nation": "Wales. We found no separate Welsh page",
+     "label": "Be Ready, wildfires",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/wildfires/"
+    },
+    {
+     "nation": "Northern Ireland. We found no wildfire page",
+     "label": "nidirect, be ready for emergencies",
+     "url": "https://www.nidirect.gov.uk/campaigns/be-ready-emergencies"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Wildfire Aware",
+     "url": "https://nfcc.org.uk/our-services/campaigns/wildfire-aware/",
+     "what": "The fire chiefs' advice in one place"
+    },
+    {
+     "label": "Protect your home from wildfire",
+     "url": "https://www.firescotland.gov.uk/outdoors/wildfires/protecting-your-home-from-wildfire/",
+     "what": "How to make a safety zone, from Scotland's fire service"
+    },
+    {
+     "label": "How emergency alerts work",
+     "url": "https://www.gov.uk/alerts",
+     "what": "And how to check they are on"
+    }
+   ],
+   "ours": [],
+   "related": [
+    "extreme-heat",
+    "water-shortage",
+    "no-signal"
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "slug": "no-signal",
+   "name": "Losing phone and internet",
+   "short": "No signal, no broadband, no landline",
+   "title": "How to get ready for losing phone and internet",
+   "description": "What to do if your mobile signal, broadband or landline goes down in the UK, including how to reach 999.",
+   "intro": "Masts and broadband need mains power, and so do most modern landlines. A little paper and a radio fill the gap.",
+   "calls": [
+    {
+     "n": "999",
+     "who": "Free from any phone, even with no credit. 112 works too"
+    },
+    {
+     "n": "18000",
+     "who": "Relay UK, for deaf and speech-impaired people"
+    },
+    {
+     "n": "105",
+     "who": "Power cut in England, Scotland or Wales. Free, any time"
+    },
+    {
+     "n": "03457 643 643",
+     "who": "Power cut in Northern Ireland (NIE Networks)"
+    }
+   ],
+   "number": {
+    "value": "23%",
+    "text": "of UK adults said they had a battery, solar or wind-up FM radio at home in spring 2026.",
+    "kind": "reported",
+    "source": "Cabinet Office survey, 2026",
+    "url": "https://www.gov.uk/government/statistics/uk-public-survey-of-risk-perception-resilience-and-preparedness-2026/uk-public-survey-of-risk-perception-resilience-and-preparedness-2026-headline-findings-html"
+   },
+   "beforeLine": "Ten minutes with a pen covers half of this.",
+   "before": [
+    {
+     "t": "Write key numbers on paper: family, neighbours, GP, energy, water and 105.",
+     "free": true,
+     "s": "br-phone"
+    },
+    {
+     "t": "Agree a place to meet if you cannot reach each other.",
+     "free": true,
+     "s": "br-phone"
+    },
+    {
+     "t": "Turn on Wi-Fi calling in your phone's settings.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Tell your landline provider if you rely on it and have no reliable mobile signal.",
+     "free": true,
+     "s": "ofcom-line"
+    },
+    {
+     "t": "If you have a care alarm, tell your phone provider and the alarm company.",
+     "free": true,
+     "s": "ofcom-line"
+    },
+    {
+     "t": "Deaf, hard of hearing or speech impaired? Text \"register\" to 999 to set up emergency texts.",
+     "free": true,
+     "s": "relay"
+    },
+    {
+     "t": "Keep a battery or wind-up radio, spare batteries and a list of local stations.",
+     "free": false,
+     "s": "br-phone"
+    },
+    {
+     "t": "Keep a power bank charged.",
+     "free": false,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Download or print maps, and keep a little cash.",
+     "free": false,
+     "s": "br-phone"
+    }
+   ],
+   "duringLine": "Save your battery and try another way.",
+   "during": [
+    {
+     "t": "In an emergency, try 999 or 112 on both a mobile and a landline.",
+     "free": true,
+     "s": "br-phone"
+    },
+    {
+     "t": "If your phone says \"emergency calls only\" or \"SOS only\", it can still reach 999.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Wait 20 seconds between attempts to call.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "If calls will not go through but you have some signal, send a text.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Dim the screen and turn on battery saver.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Try public Wi-Fi, or move a short distance.",
+     "free": true,
+     "s": "br-phone"
+    },
+    {
+     "t": "Listen to the radio for updates.",
+     "free": false,
+     "s": "br-phone"
+    },
+    {
+     "t": "Check on neighbours, especially anyone who lives alone.",
+     "free": true,
+     "s": "br-phone"
+    }
+   ],
+   "afterLine": "There is not much official advice here, but money may be due.",
+   "after": [
+    {
+     "t": "Report the fault to your provider.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "Ask about compensation if your broadband or landline is not fixed within two working days. It depends on your provider.",
+     "free": true,
+     "s": "ofcom-storm"
+    },
+    {
+     "t": "If you are not happy, use your provider's formal complaints process.",
+     "free": true,
+     "s": "ofcom-storm"
+    }
+   ],
+   "never": [
+    {
+     "t": "Assume a digital or cordless home phone works in a power cut. It will not without a battery back-up.",
+     "s": "ofcom-line"
+    },
+    {
+     "t": "Assume a care alarm still works after a move to a digital landline. Have it checked.",
+     "s": "ofcom-line"
+    },
+    {
+     "t": "Give up if 999 will not connect. Go and find help if it is safe.",
+     "s": "br-phone"
+    }
+   ],
+   "whatif": [
+    {
+     "q": "What if 999 will not connect?",
+     "a": "Try a mobile and a landline. A mobile can use any network that is working nearby. Some newer phones can reach the emergency services by satellite. If nothing works and it is safe, go to a police, fire or ambulance station, or a hospital.",
+     "s": [
+      "br-phone",
+      "ofcom-storm"
+     ]
+    },
+    {
+     "q": "What if the landline is my only phone?",
+     "a": "Digital landlines need mains power. If you depend on yours and have no working mobile or reliable signal, your provider must offer a free back-up, such as a battery unit, that lasts at least an hour. Tell them now.",
+     "s": [
+      "ofcom-line"
+     ]
+    },
+    {
+     "q": "What if I cannot reach an older relative?",
+     "a": "Agree now that if calls fail, you or someone you trust will go round, if it is safe. Ask a neighbour to knock too. Check what their alarm does when the phone or broadband is down.",
+     "s": [
+      "br-phone"
+     ]
+    }
+   ],
+   "climate": {
+    "text": "The phones are changing faster than the weather. Old copper landlines carried their own power. Digital ones need the mains, so a power cut can now take the home phone with it.",
+    "source": "Ofcom, the move to digital landlines",
+    "url": "https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls"
+   },
+   "nations": [
+    {
+     "nation": "England",
+     "label": "Be Ready, phone and broadband",
+     "url": "https://beready.campaign.gov.uk/be-informed-about-hazards/phone-broadband-outages/"
+    },
+    {
+     "nation": "Scotland. We found no page on phones yet",
+     "label": "Ready Scotland",
+     "url": "https://ready.campaign.gov.scot/"
+    },
+    {
+     "nation": "Wales",
+     "label": "GOV.WALES, how to prepare for emergencies",
+     "url": "https://www.gov.wales/how-prepare-emergencies"
+    },
+    {
+     "nation": "Northern Ireland",
+     "label": "nidirect, household emergency kit",
+     "url": "https://www.nidirect.gov.uk/articles/household-emergency-kit"
+    }
+   ],
+   "tools": [
+    {
+     "label": "Stay connected in severe weather",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/vulnerable-customers/stay-connected-in-severe-weather",
+     "what": "Ofcom's tips, including what to do about 999"
+    },
+    {
+     "label": "Your landline is changing",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls",
+     "what": "What digital landlines mean for you"
+    },
+    {
+     "label": "Mobile faults guide",
+     "url": "https://www.ofcom.org.uk/phones-and-broadband/service-quality/mobile-faults-guide",
+     "what": "How to check and report a fault"
+    },
+    {
+     "label": "999 by text or relay",
+     "url": "https://www.relayuk.bt.com/how-to-use-relay-uk/contact-999-using-relay-uk.html",
+     "what": "For deaf, hard of hearing and speech-impaired people"
+    }
+   ],
+   "ours": [
+    "phone-signal-power-cut"
+   ],
+   "related": [
+    "power-cuts",
+    "storms",
+    "snow-and-cold"
+   ],
+   "checked": "2027-01-01"
+  }
+ ]
+}
